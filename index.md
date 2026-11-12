@@ -1,1 +1,0 @@
-This repo is dedicated to the swissuniversities SemTEI 2 project
