@@ -1,0 +1,324 @@
+@prefix sari:  <https://resource.swissartresearch.net/> .
+@prefix crmtex: <http://www.cidoc-crm.org/extensions/crmtex/> .
+@prefix lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/> .
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/> .
+@prefix aaao:  <https://ontology.swissartresearch.net/aaao/> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml:   <http://www.w3.org/XML/1998/namespace> .
+@prefix skos:  <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix crmpe: <http://parthenos.d4science.org/CRMext/CRMpe.rdfs/> .
+@prefix crmdig: <http://www.ics.forth.gr/isl/CRMdig/> .
+@prefix crm:   <http://www.cidoc-crm.org/cidoc-crm/> .
+
+<http://vocab.getty.edu/page/aat/300435429>
+        a           crm:E55_Type ;
+        rdfs:label  "materials / techniques description"@en .
+
+<http://vocab.getty.edu/page/aat/300418049>
+        a           crm:E55_Type ;
+        rdfs:label  "brief text"@en .
+
+<http://vocab.getty.edu/aat/300139067>
+        a           crm:E55_Type ;
+        rdfs:label  "summary"@en .
+
+<https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.yOWUBS>
+        a           crmtex:TX4_Writing_Field ;
+        rdfs:label  "Writing Segment 20_Ms_212_11_1.xml_p.yOWUBS" .
+
+<https://resource.swissartresearch.net/textsegment/paragraph/20_Ms_212_11_1.xml_p.vnzgnS>
+        a                 crmtex:TX7_Written_Text_Segment ;
+        rdfs:label        "Paragraph 20_Ms_212_11_1.xml_p.vnzgnS" ;
+        crm:P128_carries  <https://resource.swissartresearch.net/textsegment/20_Ms_212_11_1.xml_p.vnzgnS> ;
+        crmtex:TXP2i_is_included_within
+                <https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.vnzgnS> .
+
+<https://resource.swissartresearch.net/physicalinformationcarrier/20-Ms-212/statement/4723D4EC-1F88-33BC-AD46-C070D76B2869>
+        a                              crm:E33_Linguistic_Object ;
+        rdfs:label                     "Condition/examination description about 20-Ms-212" ;
+        crm:P190_has_symbolic_content  "teilweise gefaltet"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300435425> .
+
+<https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.CfoZ1H>
+        a           crmtex:TX4_Writing_Field ;
+        rdfs:label  "Writing Segment 20_Ms_212_11_1.xml_p.CfoZ1H" .
+
+<http://vocab.getty.edu/page/aat/300435430>
+        a           crm:E55_Type ;
+        rdfs:label  "dimension description"@en .
+
+<https://resource.swissartresearch.net/textsegment/paragraph/20_Ms_212_11_1.xml_p.yOWUBS>
+        a                 crmtex:TX7_Written_Text_Segment ;
+        rdfs:label        "Paragraph 20_Ms_212_11_1.xml_p.yOWUBS" ;
+        crm:P128_carries  <https://resource.swissartresearch.net/textsegment/20_Ms_212_11_1.xml_p.yOWUBS> ;
+        crmtex:TXP2i_is_included_within
+                <https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.yOWUBS> .
+
+<https://resource.swissartresearch.net/bibliographicitem/biblioregister.xml_Texier1839>
+        a           crm:E33_Linguistic_Object ;
+        rdfs:label  "Texier A. M. Vol III pl. 169 u. ff." .
+
+<https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.qeQYo3>
+        a           crmtex:TX4_Writing_Field ;
+        rdfs:label  "Writing Segment 20_Ms_212_11_1.xml_p.qeQYo3" .
+
+<https://resource.swissartresearch.net/textsegment/20_Ms_212_11_1.xml_p.6Soxpv>
+        a                              crm:E33_Linguistic_Object ;
+        rdfs:label                     "Text 20_Ms_212_11_1.xml_p.6Soxpv" ;
+        crm:P190_has_symbolic_content  "Felsengräber"@en ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300418049> ;
+        crm:P67_refers_to              <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1844> .
+
+<https://resource.swissartresearch.net/textsegment/paragraph/20_Ms_212_11_1.xml_p.CfoZ1H>
+        a                 crmtex:TX7_Written_Text_Segment ;
+        rdfs:label        "Paragraph 20_Ms_212_11_1.xml_p.CfoZ1H" ;
+        crm:P128_carries  <https://resource.swissartresearch.net/textsegment/20_Ms_212_11_1.xml_p.CfoZ1H> ;
+        crmtex:TXP2i_is_included_within
+                <https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.CfoZ1H> .
+
+<https://resource.swissartresearch.net/physicalinformationcarrier/20-Ms-212/statement/81DC87BB-B759-3952-AD6A-7B3EE13927EE>
+        a                              crm:E33_Linguistic_Object ;
+        rdfs:label                     "Summary about 20-Ms-212" ;
+        crm:P190_has_symbolic_content  "Von Gottfried Semper geschrieben, Paginierung in Blei von Wolfgang Herrmann"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300139067> .
+
+<https://resource.swissartresearch.net/type/74718DE3-F55D-3813-8771-65AF2C6412D5>
+        a                crm:E55_Type ;
+        rdfs:label       "manuscript"@en ;
+        crm:P2_has_type  <https://vocab.getty.edu/aat/300444970> .
+
+<https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.6Soxpv>
+        a           crmtex:TX4_Writing_Field ;
+        rdfs:label  "Writing Segment 20_Ms_212_11_1.xml_p.6Soxpv" .
+
+<https://resource.swissartresearch.net/textsegment/paragraph/20_Ms_212_11_1.xml_p.VU914G>
+        a                 crmtex:TX7_Written_Text_Segment ;
+        rdfs:label        "Paragraph 20_Ms_212_11_1.xml_p.VU914G" ;
+        crm:P128_carries  <https://resource.swissartresearch.net/textsegment/20_Ms_212_11_1.xml_p.VU914G> ;
+        crmtex:TXP2i_is_included_within
+                <https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.VU914G> .
+
+<https://resource.swissartresearch.net/textsegment/20_Ms_212_11_1.xml_p.PHduOY>
+        a                              crm:E33_Linguistic_Object ;
+        rdfs:label                     "Text 20_Ms_212_11_1.xml_p.PHduOY" ;
+        crm:P190_has_symbolic_content  "II, 450"@en ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300418049> .
+
+<https://resource.swissartresearch.net/textsegment/paragraph/20_Ms_212_11_1.xml_p.qeQYo3>
+        a                 crmtex:TX7_Written_Text_Segment ;
+        rdfs:label        "Paragraph 20_Ms_212_11_1.xml_p.qeQYo3" ;
+        crm:P128_carries  <https://resource.swissartresearch.net/textsegment/20_Ms_212_11_1.xml_p.qeQYo3> ;
+        crmtex:TXP2i_is_included_within
+                <https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.qeQYo3> .
+
+<https://resource.swissartresearch.net/group/E64B0FA1-BCE5-36C3-93AD-69EBDE5F0379>
+        a           crm:E74_Group ;
+        rdfs:label  "gta Archiv" .
+
+<https://resource.swissartresearch.net/textsegment/20_Ms_212_11_1.xml_p.LUbRlj>
+        a                              crm:E33_Linguistic_Object ;
+        rdfs:label                     "Text 20_Ms_212_11_1.xml_p.LUbRlj" ;
+        crm:P190_has_symbolic_content  "Wir geben  wieder die attisch-ionischen Beispiele  abgesondert für sich,  und erkennen in ihnen, wie bereits bemerkt  wurde,  eine   veredelte Auffassung    der älteren ionischen  Norm, ganz wie die attisch-dorische Weise die veredelt  archaisch-dorische Norm enthält."@en ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300418049> .
+
+<https://resource.swissartresearch.net/textsegment/20_Ms_212_11_1.xml_p.luDGKh>
+        a                              crm:E33_Linguistic_Object ;
+        rdfs:label                     "Text 20_Ms_212_11_1.xml_p.luDGKh" ;
+        crm:P190_has_symbolic_content  "Felsennische, auf deren geglätteter   Fläche das  Portal in artis  bildnerisch figurirt.  stammen. Eine eigen für sich bestehende Gruppe bilden die attischen Monumente, die, wie bereits bemerkt wurde, dem älteren Kanon (in  Verhaltnissen und Details, in veredelter Weise wiedergeben."@en ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300418049> .
+
+<http://vocab.getty.edu/aat/300404626>
+        a           crm:E55_Type ;
+        rdfs:label  "unique identifier"@en .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1846>
+        a                crm:E18_Physical_Thing ;
+        rdfs:label       "Grabmahl der Amyntas, Telmissus, Lykien" ;
+        crm:P2_has_type  <http://vocab.getty.edu/aat/300117127> .
+
+<https://resource.swissartresearch.net/physicalinformationcarrier/20-Ms-212>
+        a                           crm:E78_Curated_Holding ;
+        rdfs:label                  "20-Ms-212" ;
+        crm:P147i_was_curated_by    <https://resource.swissartresearch.net/physicalinformationcarrier/20-Ms-212/event/curation> ;
+        crm:P1_is_identified_by     <https://resource.swissartresearch.net/physicalinformationcarrier/20-Ms-212/appellation/6E70E6D7-E330-42CE-A4E0-01B83DB866FB> ;
+        crm:P2_has_type             <https://resource.swissartresearch.net/type/74718DE3-F55D-3813-8771-65AF2C6412D5> ;
+        crm:P46_is_composed_of      "gta Ms 212, 12r" ;
+        crm:P46_is_composed_of      <https://resource.swissartresearch.net/textsegment/paragraph/20_Ms_212_11_1.xml_p.3ipbWF> , <https://resource.swissartresearch.net/textsegment/paragraph/20_Ms_212_11_1.xml_p.ErZMts> , <https://resource.swissartresearch.net/textsegment/paragraph/20_Ms_212_11_1.xml_p.qeQYo3> , <https://resource.swissartresearch.net/textsegment/paragraph/20_Ms_212_11_1.xml_p.LUbRlj> , <https://resource.swissartresearch.net/textsegment/paragraph/20_Ms_212_11_1.xml_p.luDGKh> , <https://resource.swissartresearch.net/textsegment/paragraph/20_Ms_212_11_1.xml_p.yOWUBS> , <https://resource.swissartresearch.net/textsegment/paragraph/20_Ms_212_11_1.xml_p.6Soxpv> , <https://resource.swissartresearch.net/textsegment/paragraph/20_Ms_212_11_1.xml_p.PHduOY> , <https://resource.swissartresearch.net/textsegment/paragraph/20_Ms_212_11_1.xml_p.CfoZ1H> , <https://resource.swissartresearch.net/textsegment/paragraph/20_Ms_212_11_1.xml_p.VU914G> , <https://resource.swissartresearch.net/textsegment/paragraph/20_Ms_212_11_1.xml_p.vnzgnS> ;
+        crm:P53_has_former_or_current_location
+                <https://resource.swissartresearch.net/place/304CB0C0-12D9-3892-ADD2-D70663156A2B> ;
+        crm:P67i_is_referred_to_by  <https://resource.swissartresearch.net/physicalinformationcarrier/20-Ms-212/statement/9F83BA9C-59F3-3C6A-9ED9-68EB102269F8> , <https://resource.swissartresearch.net/physicalinformationcarrier/20-Ms-212/statement/4723D4EC-1F88-33BC-AD46-C070D76B2869> , <https://resource.swissartresearch.net/physicalinformationcarrier/20-Ms-212/statement/2ABA4D71-EB26-36BB-984B-0C5D6863DD34> , <https://resource.swissartresearch.net/physicalinformationcarrier/20-Ms-212/statement/10A0A240-3D93-3F07-A6D1-C67128C4516F> , <https://resource.swissartresearch.net/physicalinformationcarrier/20-Ms-212/statement/81DC87BB-B759-3952-AD6A-7B3EE13927EE> .
+
+<http://vocab.getty.edu/page/aat/300435441>
+        a           crm:E55_Type ;
+        rdfs:label  "foliation"@en .
+
+<https://resource.swissartresearch.net/textsegment/20_Ms_212_11_1.xml_p.3ipbWF>
+        a                              crm:E33_Linguistic_Object ;
+        rdfs:label                     "Text 20_Ms_212_11_1.xml_p.3ipbWF" ;
+        crm:P190_has_symbolic_content  "Aelteste (dorisch-ionische)  Norm."@en ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300418049> .
+
+<https://resource.swissartresearch.net/textsegment/20_Ms_212_11_1.xml_p.ErZMts>
+        a                              crm:E33_Linguistic_Object ;
+        rdfs:label                     "Text 20_Ms_212_11_1.xml_p.ErZMts" ;
+        crm:P190_has_symbolic_content  "verändert"@en ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300418049> .
+
+<https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.PHduOY>
+        a           crmtex:TX4_Writing_Field ;
+        rdfs:label  "Writing Segment 20_Ms_212_11_1.xml_p.PHduOY" .
+
+<https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.3ipbWF>
+        a           crmtex:TX4_Writing_Field ;
+        rdfs:label  "Writing Segment 20_Ms_212_11_1.xml_p.3ipbWF" .
+
+<https://resource.swissartresearch.net/textsegment/paragraph/20_Ms_212_11_1.xml_p.6Soxpv>
+        a                 crmtex:TX7_Written_Text_Segment ;
+        rdfs:label        "Paragraph 20_Ms_212_11_1.xml_p.6Soxpv" ;
+        crm:P128_carries  <https://resource.swissartresearch.net/textsegment/20_Ms_212_11_1.xml_p.6Soxpv> ;
+        crmtex:TXP2i_is_included_within
+                <https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.6Soxpv> .
+
+<https://resource.swissartresearch.net/place/304CB0C0-12D9-3892-ADD2-D70663156A2B>
+        a           crm:E53_Place ;
+        rdfs:label  "Zürich" .
+
+<https://resource.swissartresearch.net/physicalinformationcarrier/20-Ms-212/event/curation>
+        a                       crm:E87_Curation_Activity ;
+        rdfs:label              "Curation Activity of 20-Ms-212" ;
+        crm:P14_carried_out_by  <https://resource.swissartresearch.net/group/E64B0FA1-BCE5-36C3-93AD-69EBDE5F0379> .
+
+<https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.LUbRlj>
+        a           crmtex:TX4_Writing_Field ;
+        rdfs:label  "Writing Segment 20_Ms_212_11_1.xml_p.LUbRlj" .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1845>
+        a                crm:E18_Physical_Thing ;
+        rdfs:label       "Ionische Felsengrabfacaden" ;
+        crm:P2_has_type  <http://vocab.getty.edu/aat/300117127> .
+
+<https://vocab.getty.edu/aat/300444970>
+        a           crm:E55_Type ;
+        rdfs:label  "form"@en .
+
+<https://resource.swissartresearch.net/textsegment/20_Ms_212_11_1.xml_p.vnzgnS>
+        a                              crm:E33_Linguistic_Object ;
+        rdfs:label                     "Text 20_Ms_212_11_1.xml_p.vnzgnS" ;
+        crm:P190_has_symbolic_content  "a. Ionische Felsengrabfacaden."@en ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300418049> ;
+        crm:P67_refers_to              <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1845> .
+
+<https://resource.swissartresearch.net/physicalinformationcarrier/20-Ms-212/statement/2ABA4D71-EB26-36BB-984B-0C5D6863DD34>
+        a                              crm:E33_Linguistic_Object ;
+        rdfs:label                     "Materials/techniques description about 20-Ms-212" ;
+        crm:P190_has_symbolic_content  "Bräunliches Papier mit schwarzer Tinte beschriftet, Korrekturen und Ergänzungen in Blei, blauer, violetter Tinte, ockerfarbenem Stift."@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300435429> .
+
+<https://resource.swissartresearch.net/textsegment/paragraph/20_Ms_212_11_1.xml_p.PHduOY>
+        a                 crmtex:TX7_Written_Text_Segment ;
+        rdfs:label        "Paragraph 20_Ms_212_11_1.xml_p.PHduOY" ;
+        crm:P128_carries  <https://resource.swissartresearch.net/textsegment/20_Ms_212_11_1.xml_p.PHduOY> ;
+        crmtex:TXP2i_is_included_within
+                <https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.PHduOY> .
+
+<https://resource.swissartresearch.net/textsegment/paragraph/20_Ms_212_11_1.xml_p.3ipbWF>
+        a                 crmtex:TX7_Written_Text_Segment ;
+        rdfs:label        "Paragraph 20_Ms_212_11_1.xml_p.3ipbWF" ;
+        crm:P128_carries  <https://resource.swissartresearch.net/textsegment/20_Ms_212_11_1.xml_p.3ipbWF> ;
+        crmtex:TXP2i_is_included_within
+                <https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.3ipbWF> .
+
+<http://vocab.getty.edu/page/aat/300435425>
+        a           crm:E55_Type ;
+        rdfs:label  "condition/examination description"@en .
+
+<https://resource.swissartresearch.net/physicalinformationcarrier/20-Ms-212/statement/9F83BA9C-59F3-3C6A-9ED9-68EB102269F8>
+        a                              crm:E33_Linguistic_Object ;
+        rdfs:label                     "Dimension description about 20-Ms-212" ;
+        crm:P190_has_symbolic_content  "46 Blätter"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300435430> .
+
+<https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.luDGKh>
+        a           crmtex:TX4_Writing_Field ;
+        rdfs:label  "Writing Segment 20_Ms_212_11_1.xml_p.luDGKh" .
+
+<https://resource.swissartresearch.net/textsegment/20_Ms_212_11_1.xml_p.yOWUBS>
+        a                              crm:E33_Linguistic_Object ;
+        rdfs:label                     "Text 20_Ms_212_11_1.xml_p.yOWUBS" ;
+        crm:P190_has_symbolic_content  "⁕ Texier A. M. Vol III pl. 169 u. ff."@en ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300418049> ;
+        crm:P67_refers_to              <https://resource.swissartresearch.net/bibliographicitem/biblioregister.xml_Texier1839> .
+
+<https://resource.swissartresearch.net/textsegment/paragraph/20_Ms_212_11_1.xml_p.LUbRlj>
+        a                 crmtex:TX7_Written_Text_Segment ;
+        rdfs:label        "Paragraph 20_Ms_212_11_1.xml_p.LUbRlj" ;
+        crm:P128_carries  <https://resource.swissartresearch.net/textsegment/20_Ms_212_11_1.xml_p.LUbRlj> ;
+        crmtex:TXP2i_is_included_within
+                <https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.LUbRlj> .
+
+<https://resource.swissartresearch.net/physicalinformationcarrier/20-Ms-212/appellation/6E70E6D7-E330-42CE-A4E0-01B83DB866FB>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "20-Ms-212" ;
+        crm:P190_has_symbolic_content  "20-Ms-212" ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300404626> .
+
+<https://resource.swissartresearch.net/textsegment/20_Ms_212_11_1.xml_p.CfoZ1H>
+        a                              crm:E33_Linguistic_Object ;
+        rdfs:label                     "Text 20_Ms_212_11_1.xml_p.CfoZ1H" ;
+        crm:P190_has_symbolic_content  "234."@en ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300418049> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1844>
+        a                crm:E18_Physical_Thing ;
+        rdfs:label       "Felsengräber" ;
+        crm:P2_has_type  <http://vocab.getty.edu/aat/300117127> .
+
+<https://resource.swissartresearch.net/textsegment/paragraph/20_Ms_212_11_1.xml_p.luDGKh>
+        a                 crmtex:TX7_Written_Text_Segment ;
+        rdfs:label        "Paragraph 20_Ms_212_11_1.xml_p.luDGKh" ;
+        crm:P128_carries  <https://resource.swissartresearch.net/textsegment/20_Ms_212_11_1.xml_p.luDGKh> ;
+        crmtex:TXP2i_is_included_within
+                <https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.luDGKh> .
+
+<http://vocab.getty.edu/aat/300117127>
+        a           crm:E55_Type ;
+        rdfs:label  "artefact"@en .
+
+<https://resource.swissartresearch.net/textsegment/20_Ms_212_11_1.xml_p.VU914G>
+        a                              crm:E33_Linguistic_Object ;
+        rdfs:label                     "Text 20_Ms_212_11_1.xml_p.VU914G" ;
+        crm:P190_has_symbolic_content  "14"@en ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300418049> .
+
+<https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.ErZMts>
+        a           crmtex:TX4_Writing_Field ;
+        rdfs:label  "Writing Segment 20_Ms_212_11_1.xml_p.ErZMts" .
+
+<https://resource.swissartresearch.net/textsegment/20_Ms_212_11_1.xml_p.qeQYo3>
+        a                              crm:E33_Linguistic_Object ;
+        rdfs:label                     "Text 20_Ms_212_11_1.xml_p.qeQYo3" ;
+        crm:P190_has_symbolic_content  "Grabmahl der Amyntas, Telmissus, Lykien.⚹."@en ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300418049> ;
+        crm:P67_refers_to              <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1846> .
+
+<https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.VU914G>
+        a           crmtex:TX4_Writing_Field ;
+        rdfs:label  "Writing Segment 20_Ms_212_11_1.xml_p.VU914G" .
+
+<https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.vnzgnS>
+        a           crmtex:TX4_Writing_Field ;
+        rdfs:label  "Writing Segment 20_Ms_212_11_1.xml_p.vnzgnS" .
+
+<https://resource.swissartresearch.net/textsegment/paragraph/20_Ms_212_11_1.xml_p.ErZMts>
+        a                 crmtex:TX7_Written_Text_Segment ;
+        rdfs:label        "Paragraph 20_Ms_212_11_1.xml_p.ErZMts" ;
+        crm:P128_carries  <https://resource.swissartresearch.net/textsegment/20_Ms_212_11_1.xml_p.ErZMts> ;
+        crmtex:TXP2i_is_included_within
+                <https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.ErZMts> .
+
+<https://resource.swissartresearch.net/physicalinformationcarrier/20-Ms-212/statement/10A0A240-3D93-3F07-A6D1-C67128C4516F>
+        a                              crm:E33_Linguistic_Object ;
+        rdfs:label                     "Foliation Description  about 20-Ms-212" ;
+        crm:P190_has_symbolic_content  "Paginierung oben links in schwarzer Tinte und in Blei von Gottfried Semper,  von Wolfgang Herrmann durchgehend paginiert."@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300435441> .

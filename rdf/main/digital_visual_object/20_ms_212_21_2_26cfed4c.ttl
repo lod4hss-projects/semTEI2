@@ -1,0 +1,68 @@
+@prefix sari:  <https://resource.swissartresearch.net/> .
+@prefix crmtex: <http://www.cidoc-crm.org/extensions/crmtex/> .
+@prefix lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/> .
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/> .
+@prefix aaao:  <https://ontology.swissartresearch.net/aaao/> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml:   <http://www.w3.org/XML/1998/namespace> .
+@prefix skos:  <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix crmpe: <http://parthenos.d4science.org/CRMext/CRMpe.rdfs/> .
+@prefix crmdig: <http://www.ics.forth.gr/isl/CRMdig/> .
+@prefix crm:   <http://www.cidoc-crm.org/cidoc-crm/> .
+
+<https://resource.swissartresearch.net/digitalvisualobject/20_Ms_212_21_2.jpg/appellation/996FD579-749E-3021-B7E3-57ACC4BB67DE>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "20_Ms_212_21_2.jpg" ;
+        crm:P190_has_symbolic_content  "20_Ms_212_21_2.jpg" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<http://vocab.getty.edu/page/aat/300055647>
+        a           crm:E55_Type ;
+        rdfs:label  "width"@en .
+
+<https://resource.swissartresearch.net/digitalvisualobject/20_Ms_212_21_2.jpg/dimension/name/AB3669A7-14D8-4908-A69A-7FABE42EA67A>
+        a                              crm:E33_Linguistic_Object ;
+        rdfs:label                     "Verbatim width dimension of 20_Ms_212_21_2.jpg" ;
+        crm:P190_has_symbolic_content  "5856px" .
+
+<https://resource.swissartresearch.net/digitallinguisticobject/20_Ms_212_21_2.xml>
+        a           crm:E33_Linguistic_Object , crmdig:D1_Digital_Object ;
+        rdfs:label  "20_Ms_212_21_2.xml" .
+
+<https://resource.swissartresearch.net/physicalinformationcarrier/20-Ms-212>
+        a           crm:E78_Curated_Holding ;
+        rdfs:label  "20-Ms-212" .
+
+<https://resource.swissartresearch.net/digitalvisualobject/20_Ms_212_21_2.jpg/dimension/name/91D09DCE-C242-4374-8A2C-01791E85C439>
+        a                              crm:E33_Linguistic_Object ;
+        rdfs:label                     "Verbatim height dimension of 20_Ms_212_21_2.jpg" ;
+        crm:P190_has_symbolic_content  "3670px" .
+
+<http://vocab.getty.edu/page/aat/300404012>
+        a           crm:E55_Type ;
+        rdfs:label  "unique identifier"@en .
+
+<https://resource.swissartresearch.net/digitalobject/20_Ms_212_21_2.jpg/dimension/BDB97307-5F90-4981-9E4D-9C39CF07D02D>
+        a                           crm:E54_Dimension ;
+        rdfs:label                  "Image dimension of 20_Ms_212_21_2.jpg" ;
+        crm:P2_has_type             <http://vocab.getty.edu/page/aat/300055647> ;
+        crm:P67i_is_referred_to_by  <https://resource.swissartresearch.net/digitalvisualobject/20_Ms_212_21_2.jpg/dimension/name/AB3669A7-14D8-4908-A69A-7FABE42EA67A> .
+
+<https://resource.swissartresearch.net/digitalvisualobject/20_Ms_212_21_2.jpg>
+        a                           crm:E36_Visual_Item , crmdig:D1_Digital_Object ;
+        rdfs:label                  "20_Ms_212_21_2.jpg" ;
+        crm:P138_represents         <https://resource.swissartresearch.net/physicalinformationcarrier/20-Ms-212> ;
+        crm:P1_is_identified_by     <https://resource.swissartresearch.net/digitalvisualobject/20_Ms_212_21_2.jpg/appellation/996FD579-749E-3021-B7E3-57ACC4BB67DE> ;
+        crm:P43_has_dimension       <https://resource.swissartresearch.net/digitalobject/20_Ms_212_21_2.jpg/dimension/BDB97307-5F90-4981-9E4D-9C39CF07D02D> , <https://resource.swissartresearch.net/digitalvisualobject/20_Ms_212_21_2.jpg/dimension/A3393B50-CEC1-4484-A54C-BAD81A542063> ;
+        crm:P67i_is_referred_to_by  <https://resource.swissartresearch.net/digitallinguisticobject/20_Ms_212_21_2.xml> .
+
+<https://resource.swissartresearch.net/digitalvisualobject/20_Ms_212_21_2.jpg/dimension/A3393B50-CEC1-4484-A54C-BAD81A542063>
+        a                           crm:E54_Dimension ;
+        rdfs:label                  "Image dimension of 20_Ms_212_21_2.jpg" ;
+        crm:P2_has_type             <http://vocab.getty.edu/page/aat/300055644> ;
+        crm:P67i_is_referred_to_by  <https://resource.swissartresearch.net/digitalvisualobject/20_Ms_212_21_2.jpg/dimension/name/91D09DCE-C242-4374-8A2C-01791E85C439> .
+
+<http://vocab.getty.edu/page/aat/300055644>
+        a           crm:E55_Type ;
+        rdfs:label  "height"@en .

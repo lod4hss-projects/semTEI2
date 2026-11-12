@@ -1,0 +1,70 @@
+@prefix sari:  <https://resource.swissartresearch.net/> .
+@prefix crmtex: <http://www.cidoc-crm.org/extensions/crmtex/> .
+@prefix lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/> .
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/> .
+@prefix aaao:  <https://ontology.swissartresearch.net/aaao/> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml:   <http://www.w3.org/XML/1998/namespace> .
+@prefix skos:  <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix crmpe: <http://parthenos.d4science.org/CRMext/CRMpe.rdfs/> .
+@prefix crmdig: <http://www.ics.forth.gr/isl/CRMdig/> .
+@prefix crm:   <http://www.cidoc-crm.org/cidoc-crm/> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1356/appellation/0C3C1521-49A7-4B24-93C5-B3BB75F5255F>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING1356" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING1356" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<http://vocab.getty.edu/aat/300311954>
+        a           crm:E55_Type ;
+        rdfs:label  "reference name"@en .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0097/appellation/E2CD54C5-9DA1-4907-8223-4C2CBB51BB6E>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING0097" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING0097" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1356/appellation/1322137E-872A-48A1-AD5C-6FC1C66C813E>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Ionische Tempel, ionischen Tempeln, Ionische Steintempel" ;
+        crm:P190_has_symbolic_content  "Ionische Tempel, ionischen Tempeln, Ionische Steintempel"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0097>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "Harpagenmonument, Harpagusmonument, Harpagosmonument von Xanthos, Xanthosmonument" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0097/appellation/D918ED5F-3B02-46FB-9F7D-D9E292C86468> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0097/appellation/16E40D2F-02D8-4CCD-A0B4-BDA1F2F6BC49> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0097/appellation/E2CD54C5-9DA1-4907-8223-4C2CBB51BB6E> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0097/appellation/D918ED5F-3B02-46FB-9F7D-D9E292C86468>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Harpagenmonument, Harpagusmonument, Harpagosmonument von Xanthos, Xanthosmonument" ;
+        crm:P190_has_symbolic_content  "Harpagenmonument, Harpagusmonument, Harpagosmonument von Xanthos, Xanthosmonument"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0097/appellation/16E40D2F-02D8-4CCD-A0B4-BDA1F2F6BC49>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Harpagusmonument bei Xanthus" ;
+        crm:P190_has_symbolic_content  "Harpagusmonument bei Xanthus"@de .
+
+<http://vocab.getty.edu/page/aat/300404012>
+        a           crm:E55_Type ;
+        rdfs:label  "unique identifier"@en .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1356/appellation/ED076465-4DE6-402F-81D9-1B60091F7655>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Tempel" ;
+        crm:P190_has_symbolic_content  "Tempel"@de .
+
+<http://vocab.getty.edu/aat/300117127>
+        a           crm:E55_Type ;
+        rdfs:label  "artefact"@en .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1356>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "Ionische Tempel, ionischen Tempeln, Ionische Steintempel" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1356/appellation/1322137E-872A-48A1-AD5C-6FC1C66C813E> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1356/appellation/ED076465-4DE6-402F-81D9-1B60091F7655> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1356/appellation/0C3C1521-49A7-4B24-93C5-B3BB75F5255F> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .

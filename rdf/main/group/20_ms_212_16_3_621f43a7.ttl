@@ -1,0 +1,42 @@
+@prefix sari:  <https://resource.swissartresearch.net/> .
+@prefix crmtex: <http://www.cidoc-crm.org/extensions/crmtex/> .
+@prefix lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/> .
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/> .
+@prefix aaao:  <https://ontology.swissartresearch.net/aaao/> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml:   <http://www.w3.org/XML/1998/namespace> .
+@prefix skos:  <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix crmpe: <http://parthenos.d4science.org/CRMext/CRMpe.rdfs/> .
+@prefix crmdig: <http://www.ics.forth.gr/isl/CRMdig/> .
+@prefix crm:   <http://www.cidoc-crm.org/cidoc-crm/> .
+
+<https://resource.swissartresearch.net/group/E64B0FA1-BCE5-36C3-93AD-69EBDE5F0379>
+        a                        crm:E74_Group ;
+        rdfs:label               "gta Archiv" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/3B794E10-42C7-37E8-AE8A-CD4BFAA0EA0B/appellation/3B794E10-42C7-37E8-AE8A-CD4BFAA0EA0B> .
+
+<https://resource.swissartresearch.net/5EC78B62-C21A-3B62-A214-08039C823EBC/appellation/5EC78B62-C21A-3B62-A214-08039C823EBC>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Semper-Edition SNF Projekt" ;
+        crm:P190_has_symbolic_content  "Semper-Edition SNF Projekt" .
+
+<https://resource.swissartresearch.net/3B794E10-42C7-37E8-AE8A-CD4BFAA0EA0B/appellation/3B794E10-42C7-37E8-AE8A-CD4BFAA0EA0B>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "gta Archiv" ;
+        crm:P190_has_symbolic_content  "gta Archiv" .
+
+<https://resource.swissartresearch.net/group/06209744-71F1-3D23-B1E0-A56A34259B44>
+        a                        crm:E74_Group ;
+        rdfs:label               "Semper-Edition SNF Projekt" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/5EC78B62-C21A-3B62-A214-08039C823EBC/appellation/5EC78B62-C21A-3B62-A214-08039C823EBC> .
+
+<https://resource.swissartresearch.net/6E683312-F0FC-3F0C-A33F-BED2EC551DF3/appellation/6E683312-F0FC-3F0C-A33F-BED2EC551DF3>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Eidgenössische Technische Hochschule" ;
+        crm:P190_has_symbolic_content  "Eidgenössische Technische Hochschule" .
+
+<https://resource.swissartresearch.net/group/BC825E22-658C-35B2-96C3-4829024FE255>
+        a                        crm:E74_Group ;
+        rdfs:label               "Eidgenössische Technische Hochschule" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/6E683312-F0FC-3F0C-A33F-BED2EC551DF3/appellation/6E683312-F0FC-3F0C-A33F-BED2EC551DF3> .

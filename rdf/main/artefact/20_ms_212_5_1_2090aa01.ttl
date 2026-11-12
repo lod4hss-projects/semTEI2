@@ -1,0 +1,87 @@
+@prefix sari:  <https://resource.swissartresearch.net/> .
+@prefix crmtex: <http://www.cidoc-crm.org/extensions/crmtex/> .
+@prefix lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/> .
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/> .
+@prefix aaao:  <https://ontology.swissartresearch.net/aaao/> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml:   <http://www.w3.org/XML/1998/namespace> .
+@prefix skos:  <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix crmpe: <http://parthenos.d4science.org/CRMext/CRMpe.rdfs/> .
+@prefix crmdig: <http://www.ics.forth.gr/isl/CRMdig/> .
+@prefix crm:   <http://www.cidoc-crm.org/cidoc-crm/> .
+
+<http://vocab.getty.edu/aat/300311954>
+        a           crm:E55_Type ;
+        rdfs:label  "reference name"@en .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1835/appellation/BBFE3378-51B8-4D7C-BA89-EF4E05FC137A>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "seli- nuntischen Figuren Skulpturen" ;
+        crm:P190_has_symbolic_content  "seli- nuntischen Figuren Skulpturen"@de .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0001/appellation/34A0AEF9-9123-43C4-ABF3-40B3E6353123>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING0001" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING0001" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1835/appellation/A52F2CF7-58DD-442F-9DFA-D65E43C2E8DC>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING1835" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING1835" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1835>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "Selinuntische Skulpturen, selinuntischen Skulpturen" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1835/appellation/5252CD45-A735-488D-86D9-25BF7CC9B47A> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1835/appellation/A9B83FED-901C-4381-BF3B-7B5F56DDFC41> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1835/appellation/0528AF51-3F4E-4478-AE32-27854843E9C8> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1835/appellation/30A8A18F-01BB-4E65-8FDD-63D00A153FD2> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1835/appellation/BBFE3378-51B8-4D7C-BA89-EF4E05FC137A> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1835/appellation/A52F2CF7-58DD-442F-9DFA-D65E43C2E8DC> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1835/appellation/30A8A18F-01BB-4E65-8FDD-63D00A153FD2>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Selinuntische Skulpturen, selinuntischen Skulpturen" ;
+        crm:P190_has_symbolic_content  "Selinuntische Skulpturen, selinuntischen Skulpturen"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1835/appellation/0528AF51-3F4E-4478-AE32-27854843E9C8>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING1835" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING1835" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0001/appellation/6E711EB5-729D-4561-80BA-AD7E4E550942>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Harpyengrabes" ;
+        crm:P190_has_symbolic_content  "Harpyengrabes"@de .
+
+<http://vocab.getty.edu/page/aat/300404012>
+        a           crm:E55_Type ;
+        rdfs:label  "unique identifier"@en .
+
+<http://vocab.getty.edu/aat/300117127>
+        a           crm:E55_Type ;
+        rdfs:label  "artefact"@en .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0001>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "Harpyengrab, Harpyengrabmal, lykischen Harpyenmonuments, lykischen sog. Harpyengrabes" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0001/appellation/BA62F34E-A6A1-4AAB-8158-2CDF8DCDD905> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0001/appellation/6E711EB5-729D-4561-80BA-AD7E4E550942> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0001/appellation/34A0AEF9-9123-43C4-ABF3-40B3E6353123> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1835/appellation/A9B83FED-901C-4381-BF3B-7B5F56DDFC41>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "selinuntischen Skulpturen" ;
+        crm:P190_has_symbolic_content  "selinuntischen Skulpturen"@de .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0001/appellation/BA62F34E-A6A1-4AAB-8158-2CDF8DCDD905>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Harpyengrab, Harpyengrabmal, lykischen Harpyenmonuments, lykischen sog. Harpyengrabes" ;
+        crm:P190_has_symbolic_content  "Harpyengrab, Harpyengrabmal, lykischen Harpyenmonuments, lykischen sog. Harpyengrabes"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1835/appellation/5252CD45-A735-488D-86D9-25BF7CC9B47A>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Selinuntische Skulpturen, selinuntischen Skulpturen" ;
+        crm:P190_has_symbolic_content  "Selinuntische Skulpturen, selinuntischen Skulpturen"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .

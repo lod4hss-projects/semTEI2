@@ -1,0 +1,93 @@
+@prefix sari:  <https://resource.swissartresearch.net/> .
+@prefix crmtex: <http://www.cidoc-crm.org/extensions/crmtex/> .
+@prefix lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/> .
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/> .
+@prefix aaao:  <https://ontology.swissartresearch.net/aaao/> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml:   <http://www.w3.org/XML/1998/namespace> .
+@prefix skos:  <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix crmpe: <http://parthenos.d4science.org/CRMext/CRMpe.rdfs/> .
+@prefix crmdig: <http://www.ics.forth.gr/isl/CRMdig/> .
+@prefix crm:   <http://www.cidoc-crm.org/cidoc-crm/> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1846/appellation/89E456C4-CFAC-44D0-A5EA-26CE9A4AE58E>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING1846" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING1846" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<http://vocab.getty.edu/aat/300311954>
+        a           crm:E55_Type ;
+        rdfs:label  "reference name"@en .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1845/appellation/A68AB4C2-586F-461C-9778-EFA8894F167B>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Ionische Felsenfacaden, Ionische Felsengrabfacaden, Ionische Gräber, Ionische Felsenportale (Lykiens), ionischen Felsenportale Lykiens" ;
+        crm:P190_has_symbolic_content  "Ionische Felsenfacaden, Ionische Felsengrabfacaden, Ionische Gräber, Ionische Felsenportale (Lykiens), ionischen Felsenportale Lykiens"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1844/appellation/37655BEE-C365-4884-B141-8440D876406E>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Felsengräber" ;
+        crm:P190_has_symbolic_content  "Felsengräber"@de .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1846>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "Grabmal des Amyntas (Telmessos in Lykien)" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1846/appellation/19692199-345C-49B6-9730-DFB0DA86FD3A> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1846/appellation/F0CBBAA8-4C23-4148-AEB6-D70F18372EDF> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1846/appellation/89E456C4-CFAC-44D0-A5EA-26CE9A4AE58E> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1844>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "Felsengräber, Felsengräbern" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1844/appellation/38CA1AC1-DCF4-4211-A432-6BE67BED3415> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1844/appellation/37655BEE-C365-4884-B141-8440D876406E> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1844/appellation/7CE2C9E5-BC4E-4D96-9FEB-C9F51C4D3711> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1846/appellation/F0CBBAA8-4C23-4148-AEB6-D70F18372EDF>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Grabmahl der Amyntas, Telmissus, Lykien" ;
+        crm:P190_has_symbolic_content  "Grabmahl der Amyntas, Telmissus, Lykien"@de .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1845/appellation/CAB5B4D7-10AC-48D8-8DA3-64DBADC72FC7>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING1845" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING1845" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1844/appellation/38CA1AC1-DCF4-4211-A432-6BE67BED3415>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Felsengräber, Felsengräbern" ;
+        crm:P190_has_symbolic_content  "Felsengräber, Felsengräbern"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1844/appellation/7CE2C9E5-BC4E-4D96-9FEB-C9F51C4D3711>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING1844" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING1844" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<http://vocab.getty.edu/page/aat/300404012>
+        a           crm:E55_Type ;
+        rdfs:label  "unique identifier"@en .
+
+<http://vocab.getty.edu/aat/300117127>
+        a           crm:E55_Type ;
+        rdfs:label  "artefact"@en .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1845>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "Ionische Felsenfacaden, Ionische Felsengrabfacaden, Ionische Gräber, Ionische Felsenportale (Lykiens), ionischen Felsenportale Lykiens" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1845/appellation/A68AB4C2-586F-461C-9778-EFA8894F167B> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1845/appellation/DEEE0658-5E8F-42BA-BDBF-67D61B5D91C5> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1845/appellation/CAB5B4D7-10AC-48D8-8DA3-64DBADC72FC7> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1846/appellation/19692199-345C-49B6-9730-DFB0DA86FD3A>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Grabmal des Amyntas (Telmessos in Lykien)" ;
+        crm:P190_has_symbolic_content  "Grabmal des Amyntas (Telmessos in Lykien)"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1845/appellation/DEEE0658-5E8F-42BA-BDBF-67D61B5D91C5>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Ionische Felsengrabfacaden" ;
+        crm:P190_has_symbolic_content  "Ionische Felsengrabfacaden"@de .

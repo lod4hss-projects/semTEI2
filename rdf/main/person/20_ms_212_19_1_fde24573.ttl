@@ -1,0 +1,96 @@
+@prefix sari:  <https://resource.swissartresearch.net/> .
+@prefix crmtex: <http://www.cidoc-crm.org/extensions/crmtex/> .
+@prefix lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/> .
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/> .
+@prefix aaao:  <https://ontology.swissartresearch.net/aaao/> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml:   <http://www.w3.org/XML/1998/namespace> .
+@prefix skos:  <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix crmpe: <http://parthenos.d4science.org/CRMext/CRMpe.rdfs/> .
+@prefix crmdig: <http://www.ics.forth.gr/isl/CRMdig/> .
+@prefix crm:   <http://www.cidoc-crm.org/cidoc-crm/> .
+
+<https://resource.swissartresearch.net/person/personen.xml_ChTe>
+        a                        crm:E21_Person ;
+        rdfs:label               "personen.xml_ChTe" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/person/personen.xml_ChTe/appellation/4FB34473-AD25-3CFE-84BB-C60E76C1B6DC> , <https://resource.swissartresearch.net/person/personen.xml_ChTe/appellation/727C34B9-3FB2-3484-A391-D65FC2EE93BA> , <https://resource.swissartresearch.net/person/personen.xml_ChTe/appellation/4E9C3F9F-E5F3-374D-916C-B35E2020A7BC> ;
+        crm:P2_has_type          <https://resource.swissartresearch.net/type/8B0A4404-8F58-388B-886B-DD0D245B22A8> .
+
+<https://resource.swissartresearch.net/EA0BB100-7905-302F-829B-F32151B5421F/appellation/EA0BB100-7905-302F-829B-F32151B5421F>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Raphael Germann" ;
+        crm:P190_has_symbolic_content  "Raphael Germann" .
+
+<https://resource.swissartresearch.net/person/personen.xml_ChTe/appellation/4FB34473-AD25-3CFE-84BB-C60E76C1B6DC>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "personen.xml_ChTe" ;
+        crm:P190_has_symbolic_content  "personen.xml_ChTe" ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300404012> .
+
+<https://resource.swissartresearch.net/person/personen.xml_Str/appellation/3E0EB4D8-95DB-3DFC-ADB3-AC5D3E14AE5B>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Strabo" ;
+        crm:P190_has_symbolic_content  "Strabo" ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300266386> .
+
+<https://resource.swissartresearch.net/person/personen.xml_ChTe/appellation/4E9C3F9F-E5F3-374D-916C-B35E2020A7BC>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Texier" ;
+        crm:P190_has_symbolic_content  "Texier" ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300266386> .
+
+<https://resource.swissartresearch.net/type/8B0A4404-8F58-388B-886B-DD0D245B22A8>
+        a           crm:E55_Type ;
+        rdfs:label  "person" .
+
+<https://resource.swissartresearch.net/person/personen.xml_ChTe/appellation/727C34B9-3FB2-3484-A391-D65FC2EE93BA>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Charles Texier" ;
+        crm:P190_has_symbolic_content  "Charles Texier" ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<http://vocab.getty.edu/aat/300404012>
+        a           crm:E55_Type ;
+        rdfs:label  "unique identifier"@en .
+
+<https://resource.swissartresearch.net/person/personen.xml_Str/appellation/4F42D2F2-37EB-3182-B446-E55B8123A716>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "personen.xml_Str" ;
+        crm:P190_has_symbolic_content  "personen.xml_Str" ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300404012> .
+
+<https://resource.swissartresearch.net/person/personen.xml_Str/appellation/7F8C3690-B877-3DEF-AA34-E409500DE66A>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Strabon (Strabo)" ;
+        crm:P190_has_symbolic_content  "Strabon (Strabo)" ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<http://vocab.getty.edu/aat/300266386>
+        a           crm:E55_Type ;
+        rdfs:label  "personal name"@en .
+
+<https://resource.swissartresearch.net/person/personen.xml_Str>
+        a                        crm:E21_Person ;
+        rdfs:label               "personen.xml_Str" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/person/personen.xml_Str/appellation/4F42D2F2-37EB-3182-B446-E55B8123A716> , <https://resource.swissartresearch.net/person/personen.xml_Str/appellation/7F8C3690-B877-3DEF-AA34-E409500DE66A> , <https://resource.swissartresearch.net/person/personen.xml_Str/appellation/3E0EB4D8-95DB-3DFC-ADB3-AC5D3E14AE5B> ;
+        crm:P2_has_type          <https://resource.swissartresearch.net/type/8B0A4404-8F58-388B-886B-DD0D245B22A8> .
+
+<https://resource.swissartresearch.net/person/75386AF8-1187-3053-BF89-DB8EBECB5D77>
+        a                        crm:E21_Person ;
+        rdfs:label               "Semper, Gottfried (1803-1879)" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/11F7942D-DB03-32E4-A825-AF34672A7372/appellation/11F7942D-DB03-32E4-A825-AF34672A7372> .
+
+<https://resource.swissartresearch.net/person/F657EA66-4542-3ADF-80A8-89DD8025017A>
+        a                        crm:E21_Person ;
+        rdfs:label               "Raphael Germann" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/EA0BB100-7905-302F-829B-F32151B5421F/appellation/EA0BB100-7905-302F-829B-F32151B5421F> .
+
+<https://resource.swissartresearch.net/11F7942D-DB03-32E4-A825-AF34672A7372/appellation/11F7942D-DB03-32E4-A825-AF34672A7372>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Semper, Gottfried (1803-1879)" ;
+        crm:P190_has_symbolic_content  "Semper, Gottfried (1803-1879)" .
+
+<http://vocab.getty.edu/aat/300311954>
+        a           crm:E55_Type ;
+        rdfs:label  "reference name"@en .

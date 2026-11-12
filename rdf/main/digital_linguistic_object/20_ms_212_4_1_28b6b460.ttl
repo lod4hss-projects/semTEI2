@@ -1,0 +1,126 @@
+@prefix crmtex: <http://www.cidoc-crm.org/extensions/crmtex/> .
+@prefix lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/> .
+@prefix aaao:  <https://ontology.swissartresearch.net/aaao/> .
+@prefix skos:  <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix crmdig: <http://www.ics.forth.gr/isl/CRMdig/> .
+@prefix sari:  <https://resource.swissartresearch.net/> .
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/> .
+@prefix la:    <https://linked.art/ns/terms/> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml:   <http://www.w3.org/XML/1998/namespace> .
+@prefix crmpe: <http://parthenos.d4science.org/CRMext/CRMpe.rdfs/> .
+@prefix crm:   <http://www.cidoc-crm.org/cidoc-crm/> .
+
+<https://resource.swissartresearch.net/artefact/26962628-B13D-35CC-9279-543C5524F974>
+        a                crm:E18_Physical_Thing ;
+        rdfs:label       "Tempel" ;
+        crm:P2_has_type  <http://vocab.getty.edu/aat/300117127> .
+
+<https://resource.swissartresearch.net/physicalinformationcarrier/20-Ms-212>
+        a           crm:E78_Curated_Holding ;
+        rdfs:label  "20-Ms-212" .
+
+<https://resource.swissartresearch.net/type/D4B0E062-F0DF-3442-8544-7F985E16C33E>
+        a           crm:E55_Type ;
+        rdfs:label  "transcribed by"@en .
+
+<https://resource.swissartresearch.net/digitallinguisticobject/20-Ms-212/event/creation/role/author/actor/D7924EE4-9C51-4FFF-A9A5-5E2190A39EA7>
+        a                         crm:PC14_carried_out_by ;
+        rdfs:label                "Role of Raphael Germann in creation of 20-Ms-212" ;
+        crm:P02_has_range         <https://resource.swissartresearch.net/person/F657EA66-4542-3ADF-80A8-89DD8025017A> ;
+        crm:P14.1_in_the_role_of  <https://resource.swissartresearch.net/type/D4B0E062-F0DF-3442-8544-7F985E16C33E> .
+
+<http://vocab.getty.edu/page/aat/300155333>
+        a           crm:E55_Type ;
+        rdfs:label  "data conversion"@en .
+
+<https://resource.swissartresearch.net/person/F657EA66-4542-3ADF-80A8-89DD8025017A>
+        a           crm:E39_Actor ;
+        rdfs:label  "Raphael Germann" .
+
+<https://resource.swissartresearch.net/group/06209744-71F1-3D23-B1E0-A56A34259B44>
+        a           crm:E74_Group ;
+        rdfs:label  "Semper-Edition SNF Projekt" .
+
+<https://resource.swissartresearch.net/digitallinguisticobject/20-Ms-212>
+        a                           crmpe:PE20_Volatile_Digital_Object , crmdig:D1_Digital_Object , crm:E33_Linguistic_Object ;
+        rdfs:label                  "20_Ms_212_4_1.xml" ;
+        crmpe:PP11i_is_volatile_digital_object_curated_by
+                <https://resource.swissartresearch.net/digitalobject/digitalservice/20-Ms-212> ;
+        crm:P1_is_identified_by     <https://resource.swissartresearch.net/digitallinguisticobject/20_Ms_212_4_1.xml/appellation/AD54EFCF-6E0B-3C6A-A962-1ED54C65E7B2> ;
+        crm:P67_refers_to           <https://resource.swissartresearch.net/person/662BCCFE-8281-3DCF-9649-0D3AB106D5E7> , <https://resource.swissartresearch.net/place/A4C01B6C-89D7-36BA-B413-E420A71E7C9E> , <https://resource.swissartresearch.net/artefact/EE8147C4-9036-32EF-87BE-74EF294D3BB7> , <https://resource.swissartresearch.net/physicalinformationcarrier/20-Ms-212> , <https://resource.swissartresearch.net/artefact/26962628-B13D-35CC-9279-543C5524F974> ;
+        crm:P67i_is_referred_to_by  <https://resource.swissartresearch.net/digitalvisualobject/20_Ms_212_4_1.jpg> ;
+        crm:P94i_was_created_by     <https://resource.swissartresearch.net/digitallinguisticobject/20-Ms-212/event/publication/9E42337B-4CB1-442B-8CE3-89B88ED7F7C1> , <https://resource.swissartresearch.net/digitallinguisticobject/20-Ms-212/event/creation/FC5CFE2A-1A4E-4D55-907C-4CC807D3D4CD> .
+
+<https://resource.swissartresearch.net/place/A4C01B6C-89D7-36BA-B413-E420A71E7C9E>
+        a           crm:E53_Place ;
+        rdfs:label  "Girgenti" .
+
+<https://resource.swissartresearch.net/digitallinguisticobject/20-Ms-212/event/creation/FC5CFE2A-1A4E-4D55-907C-4CC807D3D4CD>
+        a                      crm:E65_Creation ;
+        rdfs:label             "Creation Event of gta Ms 212, 4r" ;
+        crm:P01i_is_domain_of  <https://resource.swissartresearch.net/digitallinguisticobject/20-Ms-212/event/creation/role/author/actor/D7924EE4-9C51-4FFF-A9A5-5E2190A39EA7> , <https://resource.swissartresearch.net/digitallinguisticobject/20-Ms-212/event/creation/role/author/actor/606DC7A9-027D-4706-88C0-DC8CAB587FD6> ;
+        crm:P2_has_type        <http://vocab.getty.edu/page/aat/300155333> .
+
+<https://resource.swissartresearch.net/type/D7721DEC-066B-349C-B324-5941C1E026AA>
+        a           crm:E55_Type ;
+        rdfs:label  "converted to TEI-conformant markup"@en .
+
+<https://resource.swissartresearch.net/artefact/EE8147C4-9036-32EF-87BE-74EF294D3BB7>
+        a                crm:E18_Physical_Thing ;
+        rdfs:label       "Tempel der Olympischen Jupiter zu Girgenti" , "Tempel d. Olympischen Jupiter zu Girgenti" ;
+        crm:P2_has_type  <http://vocab.getty.edu/aat/300117127> .
+
+<https://resource.swissartresearch.net/place/304CB0C0-12D9-3892-ADD2-D70663156A2B>
+        a           crm:E53_Place ;
+        rdfs:label  "Zürich" .
+
+<https://resource.swissartresearch.net/digitallinguisticobject/20-Ms-212/event/publication/9E42337B-4CB1-442B-8CE3-89B88ED7F7C1>
+        a                     crm:E65_Creation ;
+        rdfs:label            "Publication Event of 20_Ms_212_4_1.xml" ;
+        crm:P4_has_time-span  <https://resource.swissartresearch.net/digitallinguisticobject/20-Ms-212/event/publication/timespan0C1C55D6-2C96-4F48-A62A-CB173B5EE866> ;
+        crm:P7_took_place_at  <https://resource.swissartresearch.net/place/304CB0C0-12D9-3892-ADD2-D70663156A2B> .
+
+<https://resource.swissartresearch.net/digitallinguisticobject/20-Ms-212/event/publication/timespan/appellation/202078D0B68D-4716-4930-A26D-F7F759035481>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Verbatim date of 20_Ms_212_4_1.xml" ;
+        crm:P190_has_symbolic_content  "2020"@en .
+
+<https://resource.swissartresearch.net/digitallinguisticobject/20-Ms-212/event/creation/role/author/actor/606DC7A9-027D-4706-88C0-DC8CAB587FD6>
+        a                         crm:PC14_carried_out_by ;
+        rdfs:label                "Role of Raphael Germann in creation of 20-Ms-212" ;
+        crm:P02_has_range         <https://resource.swissartresearch.net/person/F657EA66-4542-3ADF-80A8-89DD8025017A> ;
+        crm:P14.1_in_the_role_of  <https://resource.swissartresearch.net/type/D7721DEC-066B-349C-B324-5941C1E026AA> .
+
+<https://resource.swissartresearch.net/digitalvisualobject/20_Ms_212_4_1.jpg>
+        a           crm:E36_Visual_Item , crmdig:D1_Digital_Object ;
+        rdfs:label  "20_Ms_212_4_1.jpg" .
+
+<https://resource.swissartresearch.net/person/662BCCFE-8281-3DCF-9649-0D3AB106D5E7>
+        a           crm:E21_Person ;
+        rdfs:label  "Vitruv" .
+
+<https://resource.swissartresearch.net/digitallinguisticobject/20-Ms-212/event/publication/timespan0C1C55D6-2C96-4F48-A62A-CB173B5EE866>
+        a                        crm:E52_Time-Span ;
+        rdfs:label               "Timespan of the Publication Event of 20_Ms_212_4_1.xml" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/digitallinguisticobject/20-Ms-212/event/publication/timespan/appellation/202078D0B68D-4716-4930-A26D-F7F759035481> .
+
+<http://vocab.getty.edu/aat/300117127>
+        a           crm:E55_Type ;
+        rdfs:label  "artefact" .
+
+<https://resource.swissartresearch.net/digitallinguisticobject/20_Ms_212_4_1.xml/appellation/AD54EFCF-6E0B-3C6A-A962-1ED54C65E7B2>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "20_Ms_212_4_1.xml"@en ;
+        crm:P190_has_symbolic_content  "20_Ms_212_4_1.xml"@en ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<http://vocab.getty.edu/page/aat/300404012>
+        a           crm:E55_Type ;
+        rdfs:label  "unique identifier"@en .
+
+<https://resource.swissartresearch.net/digitalobject/digitalservice/20-Ms-212>
+        a                       crmpe:PE10_Digital_Curating_Service ;
+        rdfs:label              "Digital Service for 20_Ms_212_4_1.xml" ;
+        crm:P14_carried_out_by  <https://resource.swissartresearch.net/group/06209744-71F1-3D23-B1E0-A56A34259B44> .

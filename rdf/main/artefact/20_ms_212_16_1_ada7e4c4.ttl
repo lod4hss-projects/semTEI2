@@ -1,0 +1,70 @@
+@prefix sari:  <https://resource.swissartresearch.net/> .
+@prefix crmtex: <http://www.cidoc-crm.org/extensions/crmtex/> .
+@prefix lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/> .
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/> .
+@prefix aaao:  <https://ontology.swissartresearch.net/aaao/> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml:   <http://www.w3.org/XML/1998/namespace> .
+@prefix skos:  <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix crmpe: <http://parthenos.d4science.org/CRMext/CRMpe.rdfs/> .
+@prefix crmdig: <http://www.ics.forth.gr/isl/CRMdig/> .
+@prefix crm:   <http://www.cidoc-crm.org/cidoc-crm/> .
+
+<http://vocab.getty.edu/aat/300311954>
+        a           crm:E55_Type ;
+        rdfs:label  "reference name"@en .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0125>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "Tempel der Hera von Samos, Tempel der Juno von Samos, Heraion von Samos, Heräum von Samos, samische Tempel der Hera" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0125/appellation/6BCDE685-9D65-42E7-8205-A7F88338AF92> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0125/appellation/7C68A7A7-E8F4-4590-B2F8-3F036287EF5A> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0125/appellation/D45A7D74-0D6D-4B63-BA38-6B3256E0323D> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0125/appellation/D45A7D74-0D6D-4B63-BA38-6B3256E0323D>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING0125" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING0125" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<http://vocab.getty.edu/page/aat/300404012>
+        a           crm:E55_Type ;
+        rdfs:label  "unique identifier"@en .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1356/appellation/BB906984-93EB-4108-B529-02F688434546>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING1356" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING1356" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<http://vocab.getty.edu/aat/300117127>
+        a           crm:E55_Type ;
+        rdfs:label  "artefact"@en .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0125/appellation/7C68A7A7-E8F4-4590-B2F8-3F036287EF5A>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Tempel der Juno zu Samos" ;
+        crm:P190_has_symbolic_content  "Tempel der Juno zu Samos"@de .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0125/appellation/6BCDE685-9D65-42E7-8205-A7F88338AF92>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Tempel der Hera von Samos, Tempel der Juno von Samos, Heraion von Samos, Heräum von Samos, samische Tempel der Hera" ;
+        crm:P190_has_symbolic_content  "Tempel der Hera von Samos, Tempel der Juno von Samos, Heraion von Samos, Heräum von Samos, samische Tempel der Hera"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1356>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "Ionische Tempel, ionischen Tempeln, Ionische Steintempel" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1356/appellation/D2A3EA99-8C37-4B6F-BCE7-87C8780FDB9E> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1356/appellation/1CB2E45E-8722-45F2-8B45-C2A4C5C03D47> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1356/appellation/BB906984-93EB-4108-B529-02F688434546> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1356/appellation/D2A3EA99-8C37-4B6F-BCE7-87C8780FDB9E>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Ionische Tempel, ionischen Tempeln, Ionische Steintempel" ;
+        crm:P190_has_symbolic_content  "Ionische Tempel, ionischen Tempeln, Ionische Steintempel"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1356/appellation/1CB2E45E-8722-45F2-8B45-C2A4C5C03D47>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Ionische Steintempel" ;
+        crm:P190_has_symbolic_content  "Ionische Steintempel"@de .

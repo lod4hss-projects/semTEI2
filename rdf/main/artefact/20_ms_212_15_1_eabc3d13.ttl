@@ -1,0 +1,202 @@
+@prefix sari:  <https://resource.swissartresearch.net/> .
+@prefix crmtex: <http://www.cidoc-crm.org/extensions/crmtex/> .
+@prefix lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/> .
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/> .
+@prefix aaao:  <https://ontology.swissartresearch.net/aaao/> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml:   <http://www.w3.org/XML/1998/namespace> .
+@prefix skos:  <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix crmpe: <http://parthenos.d4science.org/CRMext/CRMpe.rdfs/> .
+@prefix crmdig: <http://www.ics.forth.gr/isl/CRMdig/> .
+@prefix crm:   <http://www.cidoc-crm.org/cidoc-crm/> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1699/appellation/2035964D-A7DC-47A1-A342-2EC834C93B3A>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING1699" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING1699" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1872/appellation/B72295D5-5E27-4CBA-A079-65810CA5B5AF>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING1872" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING1872" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0919>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "Plinthus, Plinthe, Plinthenbasis, quadra, Plinthus (die quadra des Vitruv)" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0919/appellation/019996E0-3F7C-4BB9-9B36-3B15558BDD37> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0919/appellation/69371589-62F7-46D2-9220-77D438E65BDB> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0919/appellation/228C1F68-CBBC-4DBC-A976-DD317A00C34B> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0919/appellation/228C1F68-CBBC-4DBC-A976-DD317A00C34B>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING0919" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING0919" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1873/appellation/0A8E3C52-EC4E-41CE-BAE0-39ECAAFC538F>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Dorisches Gebälk mit Triglyphenfries" ;
+        crm:P190_has_symbolic_content  "Dorisches Gebälk mit Triglyphenfries"@de .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1871/appellation/5E2DD014-E2F0-48BD-8157-9BBF3A13CBCD>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Prostylos" ;
+        crm:P190_has_symbolic_content  "Prostylos"@de .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1871/appellation/800F1330-F5C8-4754-A946-09FE476513DD>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Prostylos" ;
+        crm:P190_has_symbolic_content  "Prostylos"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0423/appellation/115BE5E1-2605-4E8D-9D9E-9BEEB36ACCEA>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Ionisches Heroum zu Selinunth" ;
+        crm:P190_has_symbolic_content  "Ionisches Heroum zu Selinunth"@de .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1143/appellation/60AAAB75-4060-4650-AFD3-FD83B0951026>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Säulenkapitäl, korbähnliches Säulenkapitäl, korbähnliches Säulenkapitäl (aus Athribis, Ägypten)" ;
+        crm:P190_has_symbolic_content  "Säulenkapitäl, korbähnliches Säulenkapitäl, korbähnliches Säulenkapitäl (aus Athribis, Ägypten)"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<http://vocab.getty.edu/aat/300311954>
+        a           crm:E55_Type ;
+        rdfs:label  "reference name"@en .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1871/appellation/95EBB123-18B1-4D1A-90D7-773B5A50DF85>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Prostylos" ;
+        crm:P190_has_symbolic_content  "Prostylos"@de .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1873>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "Dorisches Gebälk mit Triglyphenfries" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1873/appellation/9F8B07C0-5799-40B0-A92F-20A1B6EC91BB> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1873/appellation/0A8E3C52-EC4E-41CE-BAE0-39ECAAFC538F> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1873/appellation/E2B76C20-C620-4A35-B7E0-880D471861E4> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1871/appellation/05A8F351-61EB-4C7D-8F45-92BAC70CCC20>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING1871" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING1871" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1699>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "Säulen, Stützsäule, Säule, Standsäulen, Zwischensäule, Columnis" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1699/appellation/B7B20E65-B06F-4199-843F-68EB33D696A3> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1699/appellation/5A310507-AF01-4DC6-82C2-0820632451AD> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1699/appellation/2035964D-A7DC-47A1-A342-2EC834C93B3A> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1871/appellation/C5A16C36-D591-4ABB-914C-069D46D36ED4>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING1871" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING1871" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1872>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "Attische Basis, Attische Basen" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1872/appellation/44AC17DF-B64D-4083-88F7-218D10EA2D31> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1872/appellation/58D84A45-E7ED-4471-BD0C-4AD1B2D7DAF1> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1872/appellation/B72295D5-5E27-4CBA-A079-65810CA5B5AF> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0919/appellation/69371589-62F7-46D2-9220-77D438E65BDB>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Plinthus" ;
+        crm:P190_has_symbolic_content  "Plinthus"@de .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1699/appellation/5A310507-AF01-4DC6-82C2-0820632451AD>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Säule" ;
+        crm:P190_has_symbolic_content  "Säule"@de .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1871/appellation/33F8E3E0-137B-4A45-8C71-CF528E311BCD>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Prostylos" ;
+        crm:P190_has_symbolic_content  "Prostylos"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1873/appellation/9F8B07C0-5799-40B0-A92F-20A1B6EC91BB>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Dorisches Gebälk mit Triglyphenfries" ;
+        crm:P190_has_symbolic_content  "Dorisches Gebälk mit Triglyphenfries"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1143>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "Säulenkapitäl, korbähnliches Säulenkapitäl, korbähnliches Säulenkapitäl (aus Athribis, Ägypten)" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1143/appellation/60AAAB75-4060-4650-AFD3-FD83B0951026> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1143/appellation/337DADFA-76A3-42DA-BC2B-7E782A157B88> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1143/appellation/191B1B06-9AF7-4B95-8953-406414C865E1> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0423/appellation/705CAF71-CF02-4165-A9E7-3AFC15C22559>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Heroon von Empedocles, Tempel B von Selinunte, Heräum von Selinunte, Heroum von Selinunte" ;
+        crm:P190_has_symbolic_content  "Heroon von Empedocles, Tempel B von Selinunte, Heräum von Selinunte, Heroum von Selinunte"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0919/appellation/019996E0-3F7C-4BB9-9B36-3B15558BDD37>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Plinthus, Plinthe, Plinthenbasis, quadra, Plinthus (die quadra des Vitruv)" ;
+        crm:P190_has_symbolic_content  "Plinthus, Plinthe, Plinthenbasis, quadra, Plinthus (die quadra des Vitruv)"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1871>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "Prostylos" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1871/appellation/800F1330-F5C8-4754-A946-09FE476513DD> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1871/appellation/5E2DD014-E2F0-48BD-8157-9BBF3A13CBCD> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1871/appellation/05A8F351-61EB-4C7D-8F45-92BAC70CCC20> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1871/appellation/33F8E3E0-137B-4A45-8C71-CF528E311BCD> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1871/appellation/95EBB123-18B1-4D1A-90D7-773B5A50DF85> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1871/appellation/C5A16C36-D591-4ABB-914C-069D46D36ED4> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1873/appellation/E2B76C20-C620-4A35-B7E0-880D471861E4>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING1873" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING1873" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1143/appellation/191B1B06-9AF7-4B95-8953-406414C865E1>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING1143" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING1143" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1872/appellation/44AC17DF-B64D-4083-88F7-218D10EA2D31>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Attische Basis, Attische Basen" ;
+        crm:P190_has_symbolic_content  "Attische Basis, Attische Basen"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0423>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "Heroon von Empedocles, Tempel B von Selinunte, Heräum von Selinunte, Heroum von Selinunte" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0423/appellation/705CAF71-CF02-4165-A9E7-3AFC15C22559> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0423/appellation/115BE5E1-2605-4E8D-9D9E-9BEEB36ACCEA> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0423/appellation/5DCD6672-2401-4EBF-8766-EE92FD3A02EA> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1699/appellation/B7B20E65-B06F-4199-843F-68EB33D696A3>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Säulen, Stützsäule, Säule, Standsäulen, Zwischensäule, Columnis" ;
+        crm:P190_has_symbolic_content  "Säulen, Stützsäule, Säule, Standsäulen, Zwischensäule, Columnis"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1872/appellation/58D84A45-E7ED-4471-BD0C-4AD1B2D7DAF1>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Attische Basis" ;
+        crm:P190_has_symbolic_content  "Attische Basis"@de .
+
+<http://vocab.getty.edu/aat/300117127>
+        a           crm:E55_Type ;
+        rdfs:label  "artefact"@en .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0423/appellation/5DCD6672-2401-4EBF-8766-EE92FD3A02EA>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING0423" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING0423" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<http://vocab.getty.edu/page/aat/300404012>
+        a           crm:E55_Type ;
+        rdfs:label  "unique identifier"@en .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1143/appellation/337DADFA-76A3-42DA-BC2B-7E782A157B88>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Kapitäl" ;
+        crm:P190_has_symbolic_content  "Kapitäl"@de .

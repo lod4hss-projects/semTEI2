@@ -1,0 +1,80 @@
+@prefix sari:  <https://resource.swissartresearch.net/> .
+@prefix crmtex: <http://www.cidoc-crm.org/extensions/crmtex/> .
+@prefix lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/> .
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/> .
+@prefix aaao:  <https://ontology.swissartresearch.net/aaao/> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml:   <http://www.w3.org/XML/1998/namespace> .
+@prefix skos:  <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix crmpe: <http://parthenos.d4science.org/CRMext/CRMpe.rdfs/> .
+@prefix crmdig: <http://www.ics.forth.gr/isl/CRMdig/> .
+@prefix crm:   <http://www.cidoc-crm.org/cidoc-crm/> .
+
+<http://vocab.getty.edu/aat/300311954>
+        a           crm:E55_Type ;
+        rdfs:label  "reference name"@en .
+
+<https://resource.swissartresearch.net/place/ortsregister.xml_NIMRUD1/appellation/F4E1D58C-C05A-379C-B12E-5D379868FE3D>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Nimrud" ;
+        crm:P190_has_symbolic_content  "Nimrud" ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/place/ortsregister.xml_PERS1>
+        a                        crm:E53_Place ;
+        rdfs:label               "ortsregister.xml_PERS1" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/place/ortsregister.xml_PERS1/appellation/141A1726-4D33-38FE-AAAA-F42207D0A353> , <https://resource.swissartresearch.net/place/Persepolis/appellation/141A1726-4D33-38FE-AAAA-F42207D0A353> , <https://resource.swissartresearch.net/place/ortsregister.xml_PERS1/appellation/A784CA35-279C-306B-B079-8E930EEFA9EB> ;
+        crm:P2_has_type          <https://resource.swissartresearch.net/place/EBED715E-82A0-30F3-A950-EF6565CDC4A8> .
+
+<https://resource.swissartresearch.net/place/ortsregister.xml_PERS1/appellation/A784CA35-279C-306B-B079-8E930EEFA9EB>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "ortsregister.xml_PERS1" ;
+        crm:P190_has_symbolic_content  "ortsregister.xml_PERS1" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/place/Nimrud/appellation/F4E1D58C-C05A-379C-B12E-5D379868FE3D>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Nimrud" ;
+        crm:P190_has_symbolic_content  "Nimrud" .
+
+<https://resource.swissartresearch.net/place/304CB0C0-12D9-3892-ADD2-D70663156A2B>
+        a                        crm:E53_Place ;
+        rdfs:label               "Zürich" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/103A821A-3A6A-3B92-BC9F-74A39662BB51/appellation/103A821A-3A6A-3B92-BC9F-74A39662BB51> .
+
+<http://vocab.getty.edu/page/aat/300404012>
+        a           crm:E55_Type ;
+        rdfs:label  "unique identifier"@en .
+
+<https://resource.swissartresearch.net/103A821A-3A6A-3B92-BC9F-74A39662BB51/appellation/103A821A-3A6A-3B92-BC9F-74A39662BB51>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Zürich" ;
+        crm:P190_has_symbolic_content  "Zürich" .
+
+<https://resource.swissartresearch.net/place/EBED715E-82A0-30F3-A950-EF6565CDC4A8>
+        a           crm:E55_Type ;
+        rdfs:label  "place"@en .
+
+<https://resource.swissartresearch.net/place/ortsregister.xml_PERS1/appellation/141A1726-4D33-38FE-AAAA-F42207D0A353>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Persepolis" ;
+        crm:P190_has_symbolic_content  "Persepolis" ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/place/Persepolis/appellation/141A1726-4D33-38FE-AAAA-F42207D0A353>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Persepolis" ;
+        crm:P190_has_symbolic_content  "Persepolis" .
+
+<https://resource.swissartresearch.net/place/ortsregister.xml_NIMRUD1/appellation/37A53680-2BB9-30AB-B715-BF50DF7542FC>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "ortsregister.xml_NIMRUD1" ;
+        crm:P190_has_symbolic_content  "ortsregister.xml_NIMRUD1" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/place/ortsregister.xml_NIMRUD1>
+        a                        crm:E53_Place ;
+        rdfs:label               "ortsregister.xml_NIMRUD1" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/place/ortsregister.xml_NIMRUD1/appellation/F4E1D58C-C05A-379C-B12E-5D379868FE3D> , <https://resource.swissartresearch.net/place/Nimrud/appellation/F4E1D58C-C05A-379C-B12E-5D379868FE3D> , <https://resource.swissartresearch.net/place/ortsregister.xml_NIMRUD1/appellation/37A53680-2BB9-30AB-B715-BF50DF7542FC> ;
+        crm:P2_has_type          <https://resource.swissartresearch.net/place/EBED715E-82A0-30F3-A950-EF6565CDC4A8> .

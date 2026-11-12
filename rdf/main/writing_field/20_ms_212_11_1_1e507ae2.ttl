@@ -1,0 +1,271 @@
+@prefix sari:  <https://resource.swissartresearch.net/> .
+@prefix crmtex: <http://www.cidoc-crm.org/extensions/crmtex/> .
+@prefix lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/> .
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/> .
+@prefix aaao:  <https://ontology.swissartresearch.net/aaao/> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml:   <http://www.w3.org/XML/1998/namespace> .
+@prefix skos:  <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix crmpe: <http://parthenos.d4science.org/CRMext/CRMpe.rdfs/> .
+@prefix crmdig: <http://www.ics.forth.gr/isl/CRMdig/> .
+@prefix crm:   <http://www.cidoc-crm.org/cidoc-crm/> .
+
+<https://resource.swissartresearch.net/writing/_p.luDGKh/appellation/B287FCE4-6766-49E0-8A16-A46908F63459>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "p.luDGKh" ;
+        crm:P190_has_symbolic_content  "p.luDGKh"@en ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300404626> .
+
+<https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.yOWUBS>
+        a                             crmsci:S20_Rigid_Physical_Feature , crmtex:TX4_Writing_Field ;
+        rdfs:label                    "20_Ms_212_11_1.xml_p.yOWUBS" ;
+        crm:P168_place_is_defined_by  "85,2784 1102,2786 1102,3054 85,3052" ;
+        crm:P1_is_identified_by       <https://resource.swissartresearch.net/writing/_p.yOWUBS/appellation/E8D5BCC1-7142-4868-A3B7-DF5F47C71304> ;
+        crm:P46i_forms_part_of        <https://resource.swissartresearch.net/physicalinformationcarrier/20_Ms_212_11_1.xml_p.yOWUBS> .
+
+<https://resource.swissartresearch.net/writing/_p.yOWUBS/appellation/E8D5BCC1-7142-4868-A3B7-DF5F47C71304>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "p.yOWUBS" ;
+        crm:P190_has_symbolic_content  "p.yOWUBS"@en ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300404626> .
+
+<https://resource.swissartresearch.net/writing/_p.PHduOY/appellation/B63AC793-162F-443C-9683-98F2267E8B59>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "p.PHduOY" ;
+        crm:P190_has_symbolic_content  "p.PHduOY"@en ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300404626> .
+
+<https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.luDGKh/text_sequence_status/7C009A62-30FC-4FD3-8DC4-E17B7288AB60>
+        a           aaao:ZE49_Text_Sequence_Status ;
+        rdfs:label  "Text Sequence Status for 20_Ms_212_11_1.xml_p.luDGKh"@en ;
+        aaao:ZP94_ascribes_text_sequence_correlate
+                <https://resource.swissartresearch.net/writing/20_Ms_212_12_1.xml_p.VH63Zh> ;
+        aaao:ZP95_ascribes_text_sequence_relation
+                <https://resource.swissartresearch.net/type/D0CAB90D-8D20-357E-AF2B-9BE52F7DD25D> .
+
+<https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.CfoZ1H>
+        a                             crmsci:S20_Rigid_Physical_Feature , crmtex:TX4_Writing_Field ;
+        rdfs:label                    "20_Ms_212_11_1.xml_p.CfoZ1H" ;
+        crm:P168_place_is_defined_by  "254,154 684,152 687,421 257,423" ;
+        crm:P1_is_identified_by       <https://resource.swissartresearch.net/writing/_p.CfoZ1H/appellation/82758294-3201-4BBB-ABDA-EFBB7A255BA0> ;
+        crm:P46i_forms_part_of        <https://resource.swissartresearch.net/physicalinformationcarrier/20_Ms_212_11_1.xml_p.CfoZ1H> .
+
+<https://resource.swissartresearch.net/writing/20_Ms_212_12_1.xml_p.VH63Zh>
+        a           crmsci:S20_Rigid_Physical_Feature , crmtex:TX4_Writing_Field ;
+        rdfs:label  "20_Ms_212_12_1.xml_p.VH63Zh" .
+
+<https://resource.swissartresearch.net/writing/_p.vnzgnS/appellation/16BBE2F7-410A-48E6-95DF-10F0196A0399>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "p.vnzgnS" ;
+        crm:P190_has_symbolic_content  "p.vnzgnS"@en ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300404626> .
+
+<https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.qeQYo3>
+        a                             crmsci:S20_Rigid_Physical_Feature , crmtex:TX4_Writing_Field ;
+        rdfs:label                    "20_Ms_212_11_1.xml_p.qeQYo3" ;
+        crm:P168_place_is_defined_by  "1226,2770 2644,2770 2644,3044 1226,3044" ;
+        crm:P1_is_identified_by       <https://resource.swissartresearch.net/writing/_p.qeQYo3/appellation/7BBAA033-2356-4EF7-AC81-C0DBACAAD93B> ;
+        crm:P46i_forms_part_of        <https://resource.swissartresearch.net/physicalinformationcarrier/20_Ms_212_11_1.xml_p.qeQYo3> ;
+        aaao:ZP93i_is_text_sequence_subject_ascribed_by
+                <https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.qeQYo3/text_sequence_status/EAD61D90-4E72-42D9-8ED9-391D6472E419> .
+
+<https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.6Soxpv>
+        a                             crmsci:S20_Rigid_Physical_Feature , crmtex:TX4_Writing_Field ;
+        rdfs:label                    "20_Ms_212_11_1.xml_p.6Soxpv" ;
+        crm:P168_place_is_defined_by  "1131,2451 2402,2451 2402,2583 1131,2583" ;
+        crm:P1_is_identified_by       <https://resource.swissartresearch.net/writing/_p.6Soxpv/appellation/827E45B1-8D31-444A-8A64-15AEF0999F15> ;
+        crm:P46i_forms_part_of        <https://resource.swissartresearch.net/physicalinformationcarrier/20_Ms_212_11_1.xml_p.6Soxpv> ;
+        aaao:ZP93i_is_text_sequence_subject_ascribed_by
+                <https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.6Soxpv/text_sequence_status/643FAB93-1967-488A-8A8B-7F37A4D904A8> .
+
+<https://resource.swissartresearch.net/physicalinformationcarrier/20_Ms_212_11_1.xml_p.6Soxpv>
+        a           crm:E78_Curated_Holding ;
+        rdfs:label  "20_Ms_212_11_1.xml_p.6Soxpv" .
+
+<https://resource.swissartresearch.net/writing/_p.VU914G/appellation/F74969BC-09B5-49B3-8D16-8843F42DAA57>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "p.VU914G" ;
+        crm:P190_has_symbolic_content  "p.VU914G"@en ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300404626> .
+
+<https://resource.swissartresearch.net/writing/_p.qeQYo3/appellation/7BBAA033-2356-4EF7-AC81-C0DBACAAD93B>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "p.qeQYo3" ;
+        crm:P190_has_symbolic_content  "p.qeQYo3"@en ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300404626> .
+
+<https://resource.swissartresearch.net/physicalinformationcarrier/20_Ms_212_11_1.xml_p.PHduOY>
+        a           crm:E78_Curated_Holding ;
+        rdfs:label  "20_Ms_212_11_1.xml_p.PHduOY" .
+
+<https://resource.swissartresearch.net/writing/_p.6Soxpv/appellation/827E45B1-8D31-444A-8A64-15AEF0999F15>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "p.6Soxpv" ;
+        crm:P190_has_symbolic_content  "p.6Soxpv"@en ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300404626> .
+
+<https://resource.swissartresearch.net/physicalinformationcarrier/20_Ms_212_11_1.xml_p.LUbRlj>
+        a           crm:E78_Curated_Holding ;
+        rdfs:label  "20_Ms_212_11_1.xml_p.LUbRlj" .
+
+<http://vocab.getty.edu/aat/300404626>
+        a           crm:E55_Type ;
+        rdfs:label  "unique identifier"@en .
+
+<https://resource.swissartresearch.net/writing/_p.LUbRlj/appellation/1145698E-A905-4BB5-852E-37BC69535AC6>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "p.LUbRlj" ;
+        crm:P190_has_symbolic_content  "p.LUbRlj"@en ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300404626> .
+
+<https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.qeQYo3/text_sequence_status/EAD61D90-4E72-42D9-8ED9-391D6472E419>
+        a           aaao:ZE49_Text_Sequence_Status ;
+        rdfs:label  "Text Sequence Status for 20_Ms_212_11_1.xml_p.qeQYo3"@en ;
+        aaao:ZP94_ascribes_text_sequence_correlate
+                <https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.luDGKh> ;
+        aaao:ZP95_ascribes_text_sequence_relation
+                <https://resource.swissartresearch.net/type/D0CAB90D-8D20-357E-AF2B-9BE52F7DD25D> .
+
+<https://resource.swissartresearch.net/physicalinformationcarrier/20_Ms_212_11_1.xml_p.luDGKh>
+        a           crm:E78_Curated_Holding ;
+        rdfs:label  "20_Ms_212_11_1.xml_p.luDGKh" .
+
+<https://resource.swissartresearch.net/type/D0CAB90D-8D20-357E-AF2B-9BE52F7DD25D>
+        a           crm:E55_Type ;
+        rdfs:label  "next"@en .
+
+<https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.3ipbWF>
+        a                             crmsci:S20_Rigid_Physical_Feature , crmtex:TX4_Writing_Field ;
+        rdfs:label                    "20_Ms_212_11_1.xml_p.3ipbWF" ;
+        crm:P168_place_is_defined_by  "155,2161 2251,2134 2251,2419 1117,2412 1115,2307 615,2339 124,2345" ;
+        crm:P1_is_identified_by       <https://resource.swissartresearch.net/writing/_p.3ipbWF/appellation/62CD4846-C49D-4ADA-A438-92F5CCCDBEE3> ;
+        crm:P46i_forms_part_of        <https://resource.swissartresearch.net/physicalinformationcarrier/20_Ms_212_11_1.xml_p.3ipbWF> ;
+        aaao:ZP93i_is_text_sequence_subject_ascribed_by
+                <https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.3ipbWF/text_sequence_status/DFE59822-CE21-4F91-89E7-02F98E995393> .
+
+<https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.LUbRlj/text_sequence_status/7476B380-7271-4B5C-BFB3-6C18F5B5384C>
+        a           aaao:ZE49_Text_Sequence_Status ;
+        rdfs:label  "Text Sequence Status for 20_Ms_212_11_1.xml_p.LUbRlj"@en ;
+        aaao:ZP94_ascribes_text_sequence_correlate
+                <https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.3ipbWF> ;
+        aaao:ZP95_ascribes_text_sequence_relation
+                <https://resource.swissartresearch.net/type/D0CAB90D-8D20-357E-AF2B-9BE52F7DD25D> .
+
+<https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.PHduOY>
+        a                             crmsci:S20_Rigid_Physical_Feature , crmtex:TX4_Writing_Field ;
+        rdfs:label                    "20_Ms_212_11_1.xml_p.PHduOY" ;
+        crm:P168_place_is_defined_by  "247,3081 649,3081 649,3284 247,3284" ;
+        crm:P1_is_identified_by       <https://resource.swissartresearch.net/writing/_p.PHduOY/appellation/B63AC793-162F-443C-9683-98F2267E8B59> ;
+        crm:P46i_forms_part_of        <https://resource.swissartresearch.net/physicalinformationcarrier/20_Ms_212_11_1.xml_p.PHduOY> .
+
+<https://resource.swissartresearch.net/physicalinformationcarrier/20_Ms_212_11_1.xml_p.3ipbWF>
+        a           crm:E78_Curated_Holding ;
+        rdfs:label  "20_Ms_212_11_1.xml_p.3ipbWF" .
+
+<https://resource.swissartresearch.net/physicalinformationcarrier/20_Ms_212_11_1.xml_p.ErZMts>
+        a           crm:E78_Curated_Holding ;
+        rdfs:label  "20_Ms_212_11_1.xml_p.ErZMts" .
+
+<https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.LUbRlj>
+        a                             crmsci:S20_Rigid_Physical_Feature , crmtex:TX4_Writing_Field ;
+        rdfs:label                    "20_Ms_212_11_1.xml_p.LUbRlj" ;
+        crm:P168_place_is_defined_by  "993,236 1787,182 1804,107 2322,107 2346,172 2520,172 2763,230 2767,1941 2461,1862 2475,1964 2471,2108 975,2156" ;
+        crm:P1_is_identified_by       <https://resource.swissartresearch.net/writing/_p.LUbRlj/appellation/1145698E-A905-4BB5-852E-37BC69535AC6> ;
+        crm:P46i_forms_part_of        <https://resource.swissartresearch.net/physicalinformationcarrier/20_Ms_212_11_1.xml_p.LUbRlj> ;
+        aaao:ZP93i_is_text_sequence_subject_ascribed_by
+                <https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.LUbRlj/text_sequence_status/7476B380-7271-4B5C-BFB3-6C18F5B5384C> .
+
+<https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.6Soxpv/text_sequence_status/643FAB93-1967-488A-8A8B-7F37A4D904A8>
+        a           aaao:ZE49_Text_Sequence_Status ;
+        rdfs:label  "Text Sequence Status for 20_Ms_212_11_1.xml_p.6Soxpv"@en ;
+        aaao:ZP94_ascribes_text_sequence_correlate
+                <https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.vnzgnS> ;
+        aaao:ZP95_ascribes_text_sequence_relation
+                <https://resource.swissartresearch.net/type/D0CAB90D-8D20-357E-AF2B-9BE52F7DD25D> .
+
+<https://resource.swissartresearch.net/writing/_p.3ipbWF/appellation/62CD4846-C49D-4ADA-A438-92F5CCCDBEE3>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "p.3ipbWF" ;
+        crm:P190_has_symbolic_content  "p.3ipbWF"@en ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300404626> .
+
+<https://resource.swissartresearch.net/physicalinformationcarrier/20_Ms_212_11_1.xml_p.vnzgnS>
+        a           crm:E78_Curated_Holding ;
+        rdfs:label  "20_Ms_212_11_1.xml_p.vnzgnS" .
+
+<https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.luDGKh>
+        a                             crmsci:S20_Rigid_Physical_Feature , crmtex:TX4_Writing_Field ;
+        rdfs:label                    "20_Ms_212_11_1.xml_p.luDGKh" ;
+        crm:P168_place_is_defined_by  "1089,3441 770,3441 770,3249 1106,3238 1314,3037 2646,3050 2642,3105 2744,3135 2733,3225 2629,3365 2570,3445 2489,3483 2240,3546 1099,3561" ;
+        crm:P1_is_identified_by       <https://resource.swissartresearch.net/writing/_p.luDGKh/appellation/B287FCE4-6766-49E0-8A16-A46908F63459> ;
+        crm:P46i_forms_part_of        <https://resource.swissartresearch.net/physicalinformationcarrier/20_Ms_212_11_1.xml_p.luDGKh> ;
+        aaao:ZP93i_is_text_sequence_subject_ascribed_by
+                <https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.luDGKh/text_sequence_status/7C009A62-30FC-4FD3-8DC4-E17B7288AB60> .
+
+<https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.vnzgnS/text_sequence_status/B79D34AB-6D9D-4029-8FE4-C1505C706459>
+        a           aaao:ZE49_Text_Sequence_Status ;
+        rdfs:label  "Text Sequence Status for 20_Ms_212_11_1.xml_p.vnzgnS"@en ;
+        aaao:ZP94_ascribes_text_sequence_correlate
+                <https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.qeQYo3> ;
+        aaao:ZP95_ascribes_text_sequence_relation
+                <https://resource.swissartresearch.net/type/D0CAB90D-8D20-357E-AF2B-9BE52F7DD25D> .
+
+<https://resource.swissartresearch.net/writing/_p.ErZMts/appellation/052804AF-BF0F-4894-896C-DFDDEB4A933F>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "p.ErZMts" ;
+        crm:P190_has_symbolic_content  "p.ErZMts"@en ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300404626> .
+
+<https://resource.swissartresearch.net/physicalinformationcarrier/20_Ms_212_11_1.xml_p.yOWUBS>
+        a           crm:E78_Curated_Holding ;
+        rdfs:label  "20_Ms_212_11_1.xml_p.yOWUBS" .
+
+<https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.ErZMts>
+        a                             crmsci:S20_Rigid_Physical_Feature , crmtex:TX4_Writing_Field ;
+        rdfs:label                    "20_Ms_212_11_1.xml_p.ErZMts" ;
+        crm:P168_place_is_defined_by  "113,1056 690,1056 690,1273 113,1273" ;
+        crm:P1_is_identified_by       <https://resource.swissartresearch.net/writing/_p.ErZMts/appellation/052804AF-BF0F-4894-896C-DFDDEB4A933F> ;
+        crm:P46i_forms_part_of        <https://resource.swissartresearch.net/physicalinformationcarrier/20_Ms_212_11_1.xml_p.ErZMts> .
+
+<https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.3ipbWF/text_sequence_status/DFE59822-CE21-4F91-89E7-02F98E995393>
+        a           aaao:ZE49_Text_Sequence_Status ;
+        rdfs:label  "Text Sequence Status for 20_Ms_212_11_1.xml_p.3ipbWF"@en ;
+        aaao:ZP94_ascribes_text_sequence_correlate
+                <https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.6Soxpv> ;
+        aaao:ZP95_ascribes_text_sequence_relation
+                <https://resource.swissartresearch.net/type/D0CAB90D-8D20-357E-AF2B-9BE52F7DD25D> .
+
+<https://resource.swissartresearch.net/physicalinformationcarrier/20_Ms_212_11_1.xml_p.CfoZ1H>
+        a           crm:E78_Curated_Holding ;
+        rdfs:label  "20_Ms_212_11_1.xml_p.CfoZ1H" .
+
+<https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.VU914G>
+        a                             crmsci:S20_Rigid_Physical_Feature , crmtex:TX4_Writing_Field ;
+        rdfs:label                    "20_Ms_212_11_1.xml_p.VU914G" ;
+        crm:P168_place_is_defined_by  "1156,80 1329,80 1330,228 1157,228" ;
+        crm:P1_is_identified_by       <https://resource.swissartresearch.net/writing/_p.VU914G/appellation/F74969BC-09B5-49B3-8D16-8843F42DAA57> ;
+        crm:P46i_forms_part_of        <https://resource.swissartresearch.net/physicalinformationcarrier/20_Ms_212_11_1.xml_p.VU914G> .
+
+<https://resource.swissartresearch.net/physicalinformationcarrier/20_Ms_212_11_1.xml_p.VU914G>
+        a           crm:E78_Curated_Holding ;
+        rdfs:label  "20_Ms_212_11_1.xml_p.VU914G" .
+
+<https://resource.swissartresearch.net/physicalinformationcarrier/20_Ms_212_11_1.xml_p.qeQYo3>
+        a           crm:E78_Curated_Holding ;
+        rdfs:label  "20_Ms_212_11_1.xml_p.qeQYo3" .
+
+<https://resource.swissartresearch.net/writing/_p.CfoZ1H/appellation/82758294-3201-4BBB-ABDA-EFBB7A255BA0>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "p.CfoZ1H" ;
+        crm:P190_has_symbolic_content  "p.CfoZ1H"@en ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300404626> .
+
+<https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.vnzgnS>
+        a                             crmsci:S20_Rigid_Physical_Feature , crmtex:TX4_Writing_Field ;
+        rdfs:label                    "20_Ms_212_11_1.xml_p.vnzgnS" ;
+        crm:P168_place_is_defined_by  "1085,2608 2103,2615 2103,2550 2339,2561 2365,2602 2695,2608 2695,2757 1085,2757" ;
+        crm:P1_is_identified_by       <https://resource.swissartresearch.net/writing/_p.vnzgnS/appellation/16BBE2F7-410A-48E6-95DF-10F0196A0399> ;
+        crm:P46i_forms_part_of        <https://resource.swissartresearch.net/physicalinformationcarrier/20_Ms_212_11_1.xml_p.vnzgnS> ;
+        aaao:ZP93i_is_text_sequence_subject_ascribed_by
+                <https://resource.swissartresearch.net/writing/20_Ms_212_11_1.xml_p.vnzgnS/text_sequence_status/B79D34AB-6D9D-4029-8FE4-C1505C706459> .

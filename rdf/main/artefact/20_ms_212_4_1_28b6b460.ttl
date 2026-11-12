@@ -1,0 +1,87 @@
+@prefix sari:  <https://resource.swissartresearch.net/> .
+@prefix crmtex: <http://www.cidoc-crm.org/extensions/crmtex/> .
+@prefix lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/> .
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/> .
+@prefix aaao:  <https://ontology.swissartresearch.net/aaao/> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml:   <http://www.w3.org/XML/1998/namespace> .
+@prefix skos:  <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix crmpe: <http://parthenos.d4science.org/CRMext/CRMpe.rdfs/> .
+@prefix crmdig: <http://www.ics.forth.gr/isl/CRMdig/> .
+@prefix crm:   <http://www.cidoc-crm.org/cidoc-crm/> .
+
+<http://vocab.getty.edu/aat/300311954>
+        a           crm:E55_Type ;
+        rdfs:label  "reference name"@en .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0251/appellation/4645979C-7089-4396-9951-5B7E8207F725>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING0251" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING0251" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1815>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "Tempel des Olympischen Jupiter (Agrigent), Tempel des Zeus (Agrigent)" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1815/appellation/ADBFD880-40E8-4883-9C02-16A5A1525960> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1815/appellation/2D0C6E05-10D5-4150-B024-A26A59657ACD> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1815/appellation/11F00E36-2A86-422A-9E1A-4048FAB4E6BB> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1815/appellation/BBA7F9DE-95DE-4254-8D8C-F66AB6937330> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1815/appellation/04D2437C-7912-4493-B058-2D041DF718BC> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1815/appellation/2CB40AC5-EFEC-40F0-8B08-8C57C06A5D2A> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1815/appellation/2CB40AC5-EFEC-40F0-8B08-8C57C06A5D2A>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING1815" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING1815" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1815/appellation/BBA7F9DE-95DE-4254-8D8C-F66AB6937330>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Tempel des Olympischen Jupiter (Agrigent), Tempel des Zeus (Agrigent)" ;
+        crm:P190_has_symbolic_content  "Tempel des Olympischen Jupiter (Agrigent), Tempel des Zeus (Agrigent)"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1815/appellation/2D0C6E05-10D5-4150-B024-A26A59657ACD>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Tempel der Olympischen Jupiter zu Girgenti" ;
+        crm:P190_has_symbolic_content  "Tempel der Olympischen Jupiter zu Girgenti"@de .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1815/appellation/ADBFD880-40E8-4883-9C02-16A5A1525960>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Tempel des Olympischen Jupiter (Agrigent), Tempel des Zeus (Agrigent)" ;
+        crm:P190_has_symbolic_content  "Tempel des Olympischen Jupiter (Agrigent), Tempel des Zeus (Agrigent)"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1815/appellation/11F00E36-2A86-422A-9E1A-4048FAB4E6BB>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING1815" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING1815" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<http://vocab.getty.edu/page/aat/300404012>
+        a           crm:E55_Type ;
+        rdfs:label  "unique identifier"@en .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0251/appellation/3095A24A-61F1-4C9F-BD9C-D58C28FDEEBA>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "dorische Tempel, dorischen Tempel, dorischer (nicht ionisirend attischer) Tempel, Tempel nach dorischem Kanon, rein-dorischen Tempels, streng-dorischen Tempels" ;
+        crm:P190_has_symbolic_content  "dorische Tempel, dorischen Tempel, dorischer (nicht ionisirend attischer) Tempel, Tempel nach dorischem Kanon, rein-dorischen Tempels, streng-dorischen Tempels"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<http://vocab.getty.edu/aat/300117127>
+        a           crm:E55_Type ;
+        rdfs:label  "artefact"@en .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0251>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "dorische Tempel, dorischen Tempel, dorischer (nicht ionisirend attischer) Tempel, Tempel nach dorischem Kanon, rein-dorischen Tempels, streng-dorischen Tempels" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0251/appellation/3095A24A-61F1-4C9F-BD9C-D58C28FDEEBA> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0251/appellation/A10A5087-A196-4BE9-8FCD-0E3DFDBDB313> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0251/appellation/4645979C-7089-4396-9951-5B7E8207F725> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0251/appellation/A10A5087-A196-4BE9-8FCD-0E3DFDBDB313>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Tempel" ;
+        crm:P190_has_symbolic_content  "Tempel"@de .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1815/appellation/04D2437C-7912-4493-B058-2D041DF718BC>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Tempel d. Olympischen Jupiter zu Girgenti" ;
+        crm:P190_has_symbolic_content  "Tempel d. Olympischen Jupiter zu Girgenti"@de .

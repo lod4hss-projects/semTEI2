@@ -1,0 +1,80 @@
+@prefix sari:  <https://resource.swissartresearch.net/> .
+@prefix crmtex: <http://www.cidoc-crm.org/extensions/crmtex/> .
+@prefix lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/> .
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/> .
+@prefix aaao:  <https://ontology.swissartresearch.net/aaao/> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml:   <http://www.w3.org/XML/1998/namespace> .
+@prefix skos:  <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix crmpe: <http://parthenos.d4science.org/CRMext/CRMpe.rdfs/> .
+@prefix crmdig: <http://www.ics.forth.gr/isl/CRMdig/> .
+@prefix crm:   <http://www.cidoc-crm.org/cidoc-crm/> .
+
+<http://vocab.getty.edu/aat/300311954>
+        a           crm:E55_Type ;
+        rdfs:label  "reference name"@en .
+
+<https://resource.swissartresearch.net/place/ortsregister.xml_MILET1>
+        a                        crm:E53_Place ;
+        rdfs:label               "ortsregister.xml_MILET1" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/place/ortsregister.xml_MILET1/appellation/CBF112C2-D23E-38C8-92A4-08D3F8737136> , <https://resource.swissartresearch.net/place/Milet/appellation/CBF112C2-D23E-38C8-92A4-08D3F8737136> , <https://resource.swissartresearch.net/place/ortsregister.xml_MILET1/appellation/95DD921B-41D8-3BC6-990F-D023FA607953> ;
+        crm:P2_has_type          <https://resource.swissartresearch.net/place/EBED715E-82A0-30F3-A950-EF6565CDC4A8> .
+
+<https://resource.swissartresearch.net/place/ortsregister.xml_ATHEN1/appellation/8F11E1ED-1805-3A04-8792-57E31380CFCB>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "ortsregister.xml_ATHEN1" ;
+        crm:P190_has_symbolic_content  "ortsregister.xml_ATHEN1" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/103A821A-3A6A-3B92-BC9F-74A39662BB51/appellation/103A821A-3A6A-3B92-BC9F-74A39662BB51>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Zürich" ;
+        crm:P190_has_symbolic_content  "Zürich" .
+
+<https://resource.swissartresearch.net/place/ortsregister.xml_ATHEN1>
+        a                        crm:E53_Place ;
+        rdfs:label               "ortsregister.xml_ATHEN1" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/place/ortsregister.xml_ATHEN1/appellation/8F960826-21ED-38A3-B341-6CAE9740E8FE> , <https://resource.swissartresearch.net/place/Athen/appellation/8F960826-21ED-38A3-B341-6CAE9740E8FE> , <https://resource.swissartresearch.net/place/ortsregister.xml_ATHEN1/appellation/8F11E1ED-1805-3A04-8792-57E31380CFCB> ;
+        crm:P2_has_type          <https://resource.swissartresearch.net/place/EBED715E-82A0-30F3-A950-EF6565CDC4A8> .
+
+<https://resource.swissartresearch.net/place/304CB0C0-12D9-3892-ADD2-D70663156A2B>
+        a                        crm:E53_Place ;
+        rdfs:label               "Zürich" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/103A821A-3A6A-3B92-BC9F-74A39662BB51/appellation/103A821A-3A6A-3B92-BC9F-74A39662BB51> .
+
+<https://resource.swissartresearch.net/place/Athen/appellation/8F960826-21ED-38A3-B341-6CAE9740E8FE>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Athen" ;
+        crm:P190_has_symbolic_content  "Athen" .
+
+<http://vocab.getty.edu/page/aat/300404012>
+        a           crm:E55_Type ;
+        rdfs:label  "unique identifier"@en .
+
+<https://resource.swissartresearch.net/place/ortsregister.xml_MILET1/appellation/CBF112C2-D23E-38C8-92A4-08D3F8737136>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Milet" ;
+        crm:P190_has_symbolic_content  "Milet" ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/place/ortsregister.xml_MILET1/appellation/95DD921B-41D8-3BC6-990F-D023FA607953>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "ortsregister.xml_MILET1" ;
+        crm:P190_has_symbolic_content  "ortsregister.xml_MILET1" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/place/EBED715E-82A0-30F3-A950-EF6565CDC4A8>
+        a           crm:E55_Type ;
+        rdfs:label  "place"@en .
+
+<https://resource.swissartresearch.net/place/Milet/appellation/CBF112C2-D23E-38C8-92A4-08D3F8737136>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Milet" ;
+        crm:P190_has_symbolic_content  "Milet" .
+
+<https://resource.swissartresearch.net/place/ortsregister.xml_ATHEN1/appellation/8F960826-21ED-38A3-B341-6CAE9740E8FE>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Athen" ;
+        crm:P190_has_symbolic_content  "Athen" ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .

@@ -1,0 +1,225 @@
+@prefix sari:  <https://resource.swissartresearch.net/> .
+@prefix crmtex: <http://www.cidoc-crm.org/extensions/crmtex/> .
+@prefix lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/> .
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/> .
+@prefix aaao:  <https://ontology.swissartresearch.net/aaao/> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml:   <http://www.w3.org/XML/1998/namespace> .
+@prefix skos:  <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix crmpe: <http://parthenos.d4science.org/CRMext/CRMpe.rdfs/> .
+@prefix crmdig: <http://www.ics.forth.gr/isl/CRMdig/> .
+@prefix crm:   <http://www.cidoc-crm.org/cidoc-crm/> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1864/appellation/F6C9C864-8AF1-47C9-AAE7-635A44AB9411>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Tempelruine von Milet, Tempeltrümmer von Milet" ;
+        crm:P190_has_symbolic_content  "Tempelruine von Milet, Tempeltrümmer von Milet"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1868/appellation/EA54C7B3-BA20-4759-9337-AA53BEE1687A>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Zophoros" ;
+        crm:P190_has_symbolic_content  "Zophoros"@de .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1356/appellation/B4D5661E-8BA1-42D3-B377-27C9A40C26DC>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Tempel" ;
+        crm:P190_has_symbolic_content  "Tempel"@de .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1865>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "Gebälk der Tempelruine von Milet" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1865/appellation/04DA90EB-EE4B-4550-AAF6-A030B0F92228> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1865/appellation/D36B2D4D-275B-4383-9B9E-621A45D9864A> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1865/appellation/2473980C-0FAF-4359-9AAE-B31C3C9404D7> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1866/appellation/FDBB4C21-C936-434D-86F2-D878EEE76238>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Decken" ;
+        crm:P190_has_symbolic_content  "Decken"@de .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1356/appellation/D4177FE3-41A0-4762-A26D-3341A9F58A4B>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING1356" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING1356" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1869/appellation/7CA7F9ED-2A09-4397-8778-7AE74B424107>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Toichos" ;
+        crm:P190_has_symbolic_content  "Toichos"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1869/appellation/D38986D9-0CA2-4ECE-99F8-8C0830A07DAB>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Toichos" ;
+        crm:P190_has_symbolic_content  "Toichos"@de .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1868/appellation/0485A60C-223B-4D58-9483-7DE6C8E1D6D6>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Zophoros" ;
+        crm:P190_has_symbolic_content  "Zophoros"@de .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1868/appellation/6319BC53-1143-4F0B-8995-03F3C19C11E9>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING1868" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING1868" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1864/appellation/80CEBF4B-090F-48E8-BFBF-FEF949E093BF>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Tempeltrümmern" ;
+        crm:P190_has_symbolic_content  "Tempeltrümmern"@de .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1866/appellation/F1342AF1-F95D-486F-98B1-370A5DC8A5C8>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING1866" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING1866" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1864>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "Tempelruine von Milet, Tempeltrümmer von Milet" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1864/appellation/F6C9C864-8AF1-47C9-AAE7-635A44AB9411> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1864/appellation/80CEBF4B-090F-48E8-BFBF-FEF949E093BF> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1864/appellation/F14905CA-765E-4E37-91C7-D8D6619204D8> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1865/appellation/04DA90EB-EE4B-4550-AAF6-A030B0F92228>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Gebälk der Tempelruine von Milet" ;
+        crm:P190_has_symbolic_content  "Gebälk der Tempelruine von Milet"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1867/appellation/17CEB8ED-179F-4532-BE4D-607778642A75>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING1867" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING1867" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1144/appellation/8B28389C-0B72-43E7-9B7B-2A17BC01B71C>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING1144" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING1144" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<http://vocab.getty.edu/aat/300311954>
+        a           crm:E55_Type ;
+        rdfs:label  "reference name"@en .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1144/appellation/1DC1E3D4-115E-4CA1-A5ED-44C713CAF4F5>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Fries" ;
+        crm:P190_has_symbolic_content  "Fries"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1867/appellation/6A83F784-5726-489C-B93E-56DE29FB708E>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Mauerkranz" ;
+        crm:P190_has_symbolic_content  "Mauerkranz"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1869>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "Toichos" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1869/appellation/7CA7F9ED-2A09-4397-8778-7AE74B424107> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1869/appellation/D38986D9-0CA2-4ECE-99F8-8C0830A07DAB> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1869/appellation/42FD5C39-0893-430A-9AA7-F57AE3BF1150> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1144>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "Fries" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1144/appellation/1DC1E3D4-115E-4CA1-A5ED-44C713CAF4F5> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1144/appellation/B0639406-483F-4A5F-8DF9-86C40115BDD2> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1144/appellation/8B28389C-0B72-43E7-9B7B-2A17BC01B71C> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1868/appellation/7B5F6DBA-E13C-4712-B00B-88A011E4D132>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Zophoros" ;
+        crm:P190_has_symbolic_content  "Zophoros"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1869/appellation/42FD5C39-0893-430A-9AA7-F57AE3BF1150>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING1869" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING1869" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1864/appellation/F14905CA-765E-4E37-91C7-D8D6619204D8>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING1864" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING1864" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1868>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "Zophoros" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1868/appellation/85533F8A-04DB-48E5-881D-0202B7CE7A00> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1868/appellation/EA54C7B3-BA20-4759-9337-AA53BEE1687A> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1868/appellation/EAC2BDBF-0DDB-4A1E-B5A7-4649019FA011> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1868/appellation/7B5F6DBA-E13C-4712-B00B-88A011E4D132> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1868/appellation/0485A60C-223B-4D58-9483-7DE6C8E1D6D6> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1868/appellation/6319BC53-1143-4F0B-8995-03F3C19C11E9> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1868/appellation/EAC2BDBF-0DDB-4A1E-B5A7-4649019FA011>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING1868" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING1868" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1144/appellation/B0639406-483F-4A5F-8DF9-86C40115BDD2>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Fries" ;
+        crm:P190_has_symbolic_content  "Fries"@de .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1868/appellation/85533F8A-04DB-48E5-881D-0202B7CE7A00>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Zophoros" ;
+        crm:P190_has_symbolic_content  "Zophoros"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1866/appellation/E270354D-A3B8-4D4A-8996-C07F9E3276C0>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Decke der Tempelruine von Milet" ;
+        crm:P190_has_symbolic_content  "Decke der Tempelruine von Milet"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1356>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "Ionische Tempel, ionischen Tempeln, Ionische Steintempel" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1356/appellation/F9BC081E-C0CD-4A74-BF26-BD08F86480E4> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1356/appellation/B4D5661E-8BA1-42D3-B377-27C9A40C26DC> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1356/appellation/D4177FE3-41A0-4762-A26D-3341A9F58A4B> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1867/appellation/DCD0F5E9-B899-4F33-8B51-AF72797F7ED1>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Mauerkranz" ;
+        crm:P190_has_symbolic_content  "Mauerkranz"@de .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1867>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "Mauerkranz" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1867/appellation/6A83F784-5726-489C-B93E-56DE29FB708E> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1867/appellation/DCD0F5E9-B899-4F33-8B51-AF72797F7ED1> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1867/appellation/17CEB8ED-179F-4532-BE4D-607778642A75> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .
+
+<http://vocab.getty.edu/aat/300117127>
+        a           crm:E55_Type ;
+        rdfs:label  "artefact"@en .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1865/appellation/2473980C-0FAF-4359-9AAE-B31C3C9404D7>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING1865" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING1865" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<http://vocab.getty.edu/page/aat/300404012>
+        a           crm:E55_Type ;
+        rdfs:label  "unique identifier"@en .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1865/appellation/D36B2D4D-275B-4383-9B9E-621A45D9864A>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Gebälks" ;
+        crm:P190_has_symbolic_content  "Gebälks"@de .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1356/appellation/F9BC081E-C0CD-4A74-BF26-BD08F86480E4>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Ionische Tempel, ionischen Tempeln, Ionische Steintempel" ;
+        crm:P190_has_symbolic_content  "Ionische Tempel, ionischen Tempeln, Ionische Steintempel"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1866>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "Decke der Tempelruine von Milet" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1866/appellation/E270354D-A3B8-4D4A-8996-C07F9E3276C0> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1866/appellation/FDBB4C21-C936-434D-86F2-D878EEE76238> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1866/appellation/F1342AF1-F95D-486F-98B1-370A5DC8A5C8> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .

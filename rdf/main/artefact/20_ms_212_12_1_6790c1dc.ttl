@@ -1,0 +1,93 @@
+@prefix sari:  <https://resource.swissartresearch.net/> .
+@prefix crmtex: <http://www.cidoc-crm.org/extensions/crmtex/> .
+@prefix lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/> .
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/> .
+@prefix aaao:  <https://ontology.swissartresearch.net/aaao/> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml:   <http://www.w3.org/XML/1998/namespace> .
+@prefix skos:  <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix crmpe: <http://parthenos.d4science.org/CRMext/CRMpe.rdfs/> .
+@prefix crmdig: <http://www.ics.forth.gr/isl/CRMdig/> .
+@prefix crm:   <http://www.cidoc-crm.org/cidoc-crm/> .
+
+<http://vocab.getty.edu/aat/300311954>
+        a           crm:E55_Type ;
+        rdfs:label  "reference name"@en .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1842/appellation/E6205060-108B-4611-9BFD-B5BDFE340004>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Dorische Monumente, dorische Werk, dorischen Werks, Dorische Werke, dorischen Werke, Werken dorischer Kunst" ;
+        crm:P190_has_symbolic_content  "Dorische Monumente, dorische Werk, dorischen Werks, Dorische Werke, dorischen Werke, Werken dorischer Kunst"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1847/appellation/24FAF976-C391-401E-BB92-40DBFFAA96EF>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING1847" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING1847" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1843/appellation/B7322401-BCB2-47E2-9643-27091B822C44>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Werke ionischer Baukunst, Ionische Monumente, Ionische Bauwerke, Ionische Steinmonumente" ;
+        crm:P190_has_symbolic_content  "Werke ionischer Baukunst, Ionische Monumente, Ionische Bauwerke, Ionische Steinmonumente"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1843/appellation/81824CD5-71EF-4707-BAB2-9D46AC893666>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "ionischen Monumente" ;
+        crm:P190_has_symbolic_content  "ionischen Monumente"@de .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1842/appellation/A716990E-1C04-4D66-A0C5-7A8E7A541ADF>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "dorischen" ;
+        crm:P190_has_symbolic_content  "dorischen"@de .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1847/appellation/098B48DB-A9CB-4F45-B266-76F36CE83E31>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "attischen Monumente" ;
+        crm:P190_has_symbolic_content  "attischen Monumente"@de .
+
+<http://vocab.getty.edu/page/aat/300404012>
+        a           crm:E55_Type ;
+        rdfs:label  "unique identifier"@en .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1842>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "Dorische Monumente, dorische Werk, dorischen Werks, Dorische Werke, dorischen Werke, Werken dorischer Kunst" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1842/appellation/E6205060-108B-4611-9BFD-B5BDFE340004> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1842/appellation/A716990E-1C04-4D66-A0C5-7A8E7A541ADF> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1842/appellation/02279532-B1DD-4932-B135-7EE5EA250F26> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1847>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "Attische Monumente, attischen Monumente" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1847/appellation/02E34E9B-6460-408A-BCB5-26B070822FE5> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1847/appellation/098B48DB-A9CB-4F45-B266-76F36CE83E31> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1847/appellation/24FAF976-C391-401E-BB92-40DBFFAA96EF> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .
+
+<http://vocab.getty.edu/aat/300117127>
+        a           crm:E55_Type ;
+        rdfs:label  "artefact"@en .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1847/appellation/02E34E9B-6460-408A-BCB5-26B070822FE5>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Attische Monumente, attischen Monumente" ;
+        crm:P190_has_symbolic_content  "Attische Monumente, attischen Monumente"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1842/appellation/02279532-B1DD-4932-B135-7EE5EA250F26>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING1842" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING1842" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1843/appellation/E520A1D9-00EC-4204-B7B1-49477AFF5875>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING1843" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING1843" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1843>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "Werke ionischer Baukunst, Ionische Monumente, Ionische Bauwerke, Ionische Steinmonumente" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1843/appellation/B7322401-BCB2-47E2-9643-27091B822C44> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1843/appellation/81824CD5-71EF-4707-BAB2-9D46AC893666> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1843/appellation/E520A1D9-00EC-4204-B7B1-49477AFF5875> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .

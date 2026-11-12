@@ -1,0 +1,47 @@
+@prefix sari:  <https://resource.swissartresearch.net/> .
+@prefix crmtex: <http://www.cidoc-crm.org/extensions/crmtex/> .
+@prefix lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/> .
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/> .
+@prefix aaao:  <https://ontology.swissartresearch.net/aaao/> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml:   <http://www.w3.org/XML/1998/namespace> .
+@prefix skos:  <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix crmpe: <http://parthenos.d4science.org/CRMext/CRMpe.rdfs/> .
+@prefix crmdig: <http://www.ics.forth.gr/isl/CRMdig/> .
+@prefix crm:   <http://www.cidoc-crm.org/cidoc-crm/> .
+
+<http://vocab.getty.edu/aat/300311954>
+        a           crm:E55_Type ;
+        rdfs:label  "reference name"@en .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING2345>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "Zeustempel (Athen), Olympium (Athen)" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING2345/appellation/425908A7-C844-43D2-AB94-4D4B5846F9C9> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING2345/appellation/D3B9B5ED-26A1-416E-8385-40E96C33EB4A> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING2345/appellation/DAFD1B17-79A2-44CE-933D-7E76D701ED35> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .
+
+<http://vocab.getty.edu/page/aat/300404012>
+        a           crm:E55_Type ;
+        rdfs:label  "unique identifier"@en .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING2345/appellation/425908A7-C844-43D2-AB94-4D4B5846F9C9>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Zeustempel (Athen), Olympium (Athen)" ;
+        crm:P190_has_symbolic_content  "Zeustempel (Athen), Olympium (Athen)"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<http://vocab.getty.edu/aat/300117127>
+        a           crm:E55_Type ;
+        rdfs:label  "artefact"@en .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING2345/appellation/DAFD1B17-79A2-44CE-933D-7E76D701ED35>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING2345" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING2345" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING2345/appellation/D3B9B5ED-26A1-416E-8385-40E96C33EB4A>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Athenischen Jupitertempels" ;
+        crm:P190_has_symbolic_content  "Athenischen Jupitertempels"@de .

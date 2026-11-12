@@ -1,0 +1,113 @@
+@prefix sari:  <https://resource.swissartresearch.net/> .
+@prefix crmtex: <http://www.cidoc-crm.org/extensions/crmtex/> .
+@prefix lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/> .
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/> .
+@prefix aaao:  <https://ontology.swissartresearch.net/aaao/> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml:   <http://www.w3.org/XML/1998/namespace> .
+@prefix skos:  <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix crmpe: <http://parthenos.d4science.org/CRMext/CRMpe.rdfs/> .
+@prefix crmdig: <http://www.ics.forth.gr/isl/CRMdig/> .
+@prefix crm:   <http://www.cidoc-crm.org/cidoc-crm/> .
+
+<https://resource.swissartresearch.net/place/Gross-/appellation/F2C5ACD9-65FB-354D-BE97-CA21FD6CCE15>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Gross-" ;
+        crm:P190_has_symbolic_content  "Gross-" .
+
+<https://resource.swissartresearch.net/place/ortsregister.xml_GRIECHENLAND1/appellation/63125BAC-1F76-3965-BBB7-3A7FE676B657>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "ortsregister.xml_GRIECHENLAND1" ;
+        crm:P190_has_symbolic_content  "ortsregister.xml_GRIECHENLAND1" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/place/griechenlands/appellation/6F190292-2967-3825-B075-569C7606C2B3>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "griechenlands" ;
+        crm:P190_has_symbolic_content  "griechenlands" .
+
+<https://resource.swissartresearch.net/place/Siciliens/appellation/348013FB-0EE5-3D16-8C37-2B04771CDA80>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Siciliens" ;
+        crm:P190_has_symbolic_content  "Siciliens" .
+
+<https://resource.swissartresearch.net/place/ortsregister.xml_ITALIEN2/appellation/32B2DCD2-B46F-3EE6-A7F0-C39A3B1F4E85>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "ortsregister.xml_ITALIEN2" ;
+        crm:P190_has_symbolic_content  "ortsregister.xml_ITALIEN2" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/place/ortsregister.xml_GRIECHENLAND2/appellation/256112F4-953D-3B20-9B83-A9BF3983ECFE>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "ortsregister.xml_GRIECHENLAND2" ;
+        crm:P190_has_symbolic_content  "ortsregister.xml_GRIECHENLAND2" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<http://vocab.getty.edu/aat/300311954>
+        a           crm:E55_Type ;
+        rdfs:label  "reference name"@en .
+
+<https://resource.swissartresearch.net/place/ortsregister.xml_GRIECHENLAND1/appellation/9BBE5CEF-5DAC-30B4-A66C-2A1D1A8B5615>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Griechenland" ;
+        crm:P190_has_symbolic_content  "Griechenland" ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/place/ortsregister.xml_ITALIEN2/appellation/B4750FC3-79EE-3949-90DA-8C62726550E2>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Sizilien (Sicilien)" ;
+        crm:P190_has_symbolic_content  "Sizilien (Sicilien)" ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/place/ortsregister.xml_GRIECHENLAND2>
+        a                        crm:E53_Place ;
+        rdfs:label               "ortsregister.xml_GRIECHENLAND2" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/place/griechenlands/appellation/6F190292-2967-3825-B075-569C7606C2B3> , <https://resource.swissartresearch.net/place/ortsregister.xml_GRIECHENLAND2/appellation/C0FCCECC-16B3-36F1-B1A5-A3176EE71881> , <https://resource.swissartresearch.net/place/Gross-/appellation/F2C5ACD9-65FB-354D-BE97-CA21FD6CCE15> , <https://resource.swissartresearch.net/place/ortsregister.xml_GRIECHENLAND2/appellation/256112F4-953D-3B20-9B83-A9BF3983ECFE> ;
+        crm:P2_has_type          <https://resource.swissartresearch.net/place/EBED715E-82A0-30F3-A950-EF6565CDC4A8> .
+
+<https://resource.swissartresearch.net/place/304CB0C0-12D9-3892-ADD2-D70663156A2B>
+        a                        crm:E53_Place ;
+        rdfs:label               "Zürich" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/103A821A-3A6A-3B92-BC9F-74A39662BB51/appellation/103A821A-3A6A-3B92-BC9F-74A39662BB51> .
+
+<https://resource.swissartresearch.net/place/Griechen-/appellation/5030B31A-B918-3275-B256-DF92485E6221>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Griechen-" ;
+        crm:P190_has_symbolic_content  "Griechen-" .
+
+<https://resource.swissartresearch.net/place/EBED715E-82A0-30F3-A950-EF6565CDC4A8>
+        a           crm:E55_Type ;
+        rdfs:label  "place"@en .
+
+<https://resource.swissartresearch.net/place/ortsregister.xml_GRIECHENLAND1>
+        a                        crm:E53_Place ;
+        rdfs:label               "ortsregister.xml_GRIECHENLAND1" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/place/land/appellation/87CF962B-3514-3C21-90DD-7F84594662B6> , <https://resource.swissartresearch.net/place/ortsregister.xml_GRIECHENLAND1/appellation/9BBE5CEF-5DAC-30B4-A66C-2A1D1A8B5615> , <https://resource.swissartresearch.net/place/Griechen-/appellation/5030B31A-B918-3275-B256-DF92485E6221> , <https://resource.swissartresearch.net/place/ortsregister.xml_GRIECHENLAND1/appellation/63125BAC-1F76-3965-BBB7-3A7FE676B657> ;
+        crm:P2_has_type          <https://resource.swissartresearch.net/place/EBED715E-82A0-30F3-A950-EF6565CDC4A8> .
+
+<https://resource.swissartresearch.net/place/land/appellation/87CF962B-3514-3C21-90DD-7F84594662B6>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "land" ;
+        crm:P190_has_symbolic_content  "land" .
+
+<https://resource.swissartresearch.net/place/ortsregister.xml_GRIECHENLAND2/appellation/C0FCCECC-16B3-36F1-B1A5-A3176EE71881>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Grossgriechenland" ;
+        crm:P190_has_symbolic_content  "Grossgriechenland" ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<http://vocab.getty.edu/page/aat/300404012>
+        a           crm:E55_Type ;
+        rdfs:label  "unique identifier"@en .
+
+<https://resource.swissartresearch.net/103A821A-3A6A-3B92-BC9F-74A39662BB51/appellation/103A821A-3A6A-3B92-BC9F-74A39662BB51>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Zürich" ;
+        crm:P190_has_symbolic_content  "Zürich" .
+
+<https://resource.swissartresearch.net/place/ortsregister.xml_ITALIEN2>
+        a                        crm:E53_Place ;
+        rdfs:label               "ortsregister.xml_ITALIEN2" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/place/ortsregister.xml_ITALIEN2/appellation/B4750FC3-79EE-3949-90DA-8C62726550E2> , <https://resource.swissartresearch.net/place/Siciliens/appellation/348013FB-0EE5-3D16-8C37-2B04771CDA80> , <https://resource.swissartresearch.net/place/ortsregister.xml_ITALIEN2/appellation/32B2DCD2-B46F-3EE6-A7F0-C39A3B1F4E85> ;
+        crm:P2_has_type          <https://resource.swissartresearch.net/place/EBED715E-82A0-30F3-A950-EF6565CDC4A8> .

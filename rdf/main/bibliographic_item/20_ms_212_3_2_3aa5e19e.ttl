@@ -1,0 +1,108 @@
+@prefix sari:  <https://resource.swissartresearch.net/> .
+@prefix crmtex: <http://www.cidoc-crm.org/extensions/crmtex/> .
+@prefix lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/> .
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/> .
+@prefix aaao:  <https://ontology.swissartresearch.net/aaao/> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml:   <http://www.w3.org/XML/1998/namespace> .
+@prefix skos:  <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix crmpe: <http://parthenos.d4science.org/CRMext/CRMpe.rdfs/> .
+@prefix crmdig: <http://www.ics.forth.gr/isl/CRMdig/> .
+@prefix crm:   <http://www.cidoc-crm.org/cidoc-crm/> .
+
+<https://resource.swissartresearch.net/bibliographicitem/gta%20Ms%20212%2C%203v/appellation/EA5E930C-91D3-40B0-B79D-3280020489D0>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "gta Ms 212, 3v" ;
+        crm:P190_has_symbolic_content  "gta Ms 212, 3v" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404013> .
+
+<https://vocab.getty.edu/aat/300189604>
+        a           crm:E55_Type ;
+        rdfs:label  "folio" .
+
+<https://resource.swissartresearch.net/physicalinformationcarrier/20-Ms-212>
+        a           crm:E78_Curated_Holding ;
+        rdfs:label  "Physical Carrier of 20-Ms-212" .
+
+<https://resource.swissartresearch.net/bibliographicitem/20-Ms-212>
+        a                           crm:E33_Linguistic_Object ;
+        rdfs:label                  "20-Ms-212" ;
+        crm:P106_is_composed_of     <https://resource.swissartresearch.net/bibliographicitem/4131E889-9BC0-3783-BEE8-4D3C9059C98A> ;
+        crm:P128i_is_carried_by     <https://resource.swissartresearch.net/physicalinformationcarrier/20-Ms-212> ;
+        crm:P16i_was_used_for       <https://resource.swissartresearch.net/bibliographicitem/20-Ms-212/event/creation/2C6F7828-FD40-46A4-814C-38399C7C2152> ;
+        crm:P1_is_identified_by     <https://resource.swissartresearch.net/bibliographicitem/20-Ms-212/appellation/4D6098D8-DADD-483C-AA35-76845A0D9CE2> ;
+        crm:P2_has_type             <https://vocab.getty.edu/aat/300028569> , <https://resource.swissartresearch.net/type/74718DE3-F55D-3813-8771-65AF2C6412D5> ;
+        crm:P67i_is_referred_to_by  <https://resource.swissartresearch.net/bibliographicitem/20-Ms-212/statement/C9BFFF01-E6B0-3EF9-BC09-C76961CDD4DD> ;
+        crm:P72_has_language        <https://resource.swissartresearch.net/type/8F0CA218-5F68-3AA4-ADEA-E4B25A65239B> .
+
+<http://vocab.getty.edu/page/aat/300435435>
+        a           crm:E55_Type ;
+        rdfs:label  "edition description"@en .
+
+<http://vocab.getty.edu/aat/300404626>
+        a           crm:E55_Type ;
+        rdfs:label  "unique identifier"@en .
+
+<https://resource.swissartresearch.net/bibliographicitem/20-Ms-212/statement/C9BFFF01-E6B0-3EF9-BC09-C76961CDD4DD>
+        a                              crm:E33_Linguistic_Object ;
+        rdfs:label                     "Description about 20-Ms-212" ;
+        crm:P190_has_symbolic_content  "Teilmanuskript zum Stil von Gottfried Semper"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300435435> .
+
+<https://resource.swissartresearch.net/bibliographicitem/20-Ms-212/event/creation/2C6F7828-FD40-46A4-814C-38399C7C2152>
+        a                      crm:E7_Activity ;
+        rdfs:label             "Publication Event of 20-Ms-212" ;
+        crm:P01i_is_domain_of  <https://resource.swissartresearch.net/bibliographicitem/20-Ms-212/event/creation/role/author/actor/75386AF8-1187-3053-BF89-DB8EBECB5D77> .
+
+<https://resource.swissartresearch.net/type/8F0CA218-5F68-3AA4-ADEA-E4B25A65239B>
+        a           crm:E56_Language ;
+        rdfs:label  "Deutsch"@de .
+
+<http://vocab.getty.edu/page/aat/300025492>
+        a           crm:E55_Type ;
+        rdfs:label  "author"@en .
+
+<https://vocab.getty.edu/aat/300444970>
+        a           crm:E55_Type ;
+        rdfs:label  "form"@en .
+
+<https://resource.swissartresearch.net/type/74718DE3-F55D-3813-8771-65AF2C6412D5>
+        a                crm:E55_Type ;
+        rdfs:label       "manuscript"@en ;
+        crm:P2_has_type  <https://vocab.getty.edu/aat/300444970> .
+
+<https://resource.swissartresearch.net/bibliographicitem/20-Ms-212/event/creation/role/author/actor/75386AF8-1187-3053-BF89-DB8EBECB5D77>
+        a                         crm:PC14_carried_out_by ;
+        rdfs:label                "Role of Semper, Gottfried (1803-1879) in publication of 20-Ms-212" ;
+        crm:P02_has_range         <https://resource.swissartresearch.net/person/75386AF8-1187-3053-BF89-DB8EBECB5D77> ;
+        crm:P14.1_in_the_role_of  <http://vocab.getty.edu/page/aat/300025492> .
+
+<https://resource.swissartresearch.net/bibliographicitem/4131E889-9BC0-3783-BEE8-4D3C9059C98A>
+        a                        crm:E33_Linguistic_Object ;
+        rdfs:label               "gta Ms 212, 3v" ;
+        crm:P128i_is_carried_by  <https://resource.swissartresearch.net/physicalinformationcarrier/4131E889-9BC0-3783-BEE8-4D3C9059C98A> ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/bibliographicitem/gta%20Ms%20212%2C%203v/appellation/EA5E930C-91D3-40B0-B79D-3280020489D0> ;
+        crm:P2_has_type          <https://vocab.getty.edu/aat/300189604> .
+
+<http://vocab.getty.edu/page/aat/300404013>
+        a           crm:E55_Type ;
+        rdfs:label  "manuscript designation"@en .
+
+<https://resource.swissartresearch.net/bibliographicitem/20-Ms-212/appellation/4D6098D8-DADD-483C-AA35-76845A0D9CE2>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "20-Ms-212" ;
+        crm:P190_has_symbolic_content  "20-Ms-212" ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300404626> .
+
+<https://resource.swissartresearch.net/person/75386AF8-1187-3053-BF89-DB8EBECB5D77>
+        a           crm:E21_Person ;
+        rdfs:label  "Semper, Gottfried (1803-1879)" .
+
+<https://resource.swissartresearch.net/physicalinformationcarrier/4131E889-9BC0-3783-BEE8-4D3C9059C98A>
+        a           crm:E78_Curated_Holding ;
+        rdfs:label  "Physical Carrier of gta Ms 212, 3v" .
+
+<https://vocab.getty.edu/aat/300028569>
+        a           crm:E55_Type ;
+        rdfs:label  "manuscripts (documents)" .

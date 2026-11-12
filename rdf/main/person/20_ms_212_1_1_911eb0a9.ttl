@@ -1,0 +1,186 @@
+@prefix sari:  <https://resource.swissartresearch.net/> .
+@prefix crmtex: <http://www.cidoc-crm.org/extensions/crmtex/> .
+@prefix lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/> .
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/> .
+@prefix aaao:  <https://ontology.swissartresearch.net/aaao/> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml:   <http://www.w3.org/XML/1998/namespace> .
+@prefix skos:  <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix crmpe: <http://parthenos.d4science.org/CRMext/CRMpe.rdfs/> .
+@prefix crmdig: <http://www.ics.forth.gr/isl/CRMdig/> .
+@prefix crm:   <http://www.cidoc-crm.org/cidoc-crm/> .
+
+<https://resource.swissartresearch.net/person/personen.xml_EF>
+        a                        crm:E21_Person ;
+        rdfs:label               "personen.xml_EF" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/person/personen.xml_EF/appellation/EC2538D8-3517-3FEC-ACD6-561ADA1AC510> , <https://resource.swissartresearch.net/person/personen.xml_EF/appellation/0B0047B5-E8AE-3DEA-9E84-D94BA579D1D5> , <https://resource.swissartresearch.net/person/personen.xml_EF/appellation/D3587883-BB9E-3C2F-83D2-43294381670A> ;
+        crm:P2_has_type          <https://resource.swissartresearch.net/type/8B0A4404-8F58-388B-886B-DD0D245B22A8> .
+
+<https://resource.swissartresearch.net/person/personen.xml_MVP/appellation/F233ED2F-49B9-3989-B77F-FA9461B24184>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Vitruv" ;
+        crm:P190_has_symbolic_content  "Vitruv" ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300266386> .
+
+<https://resource.swissartresearch.net/person/personen.xml_PXC/appellation/BA3C3536-78DD-3501-8328-365E3860ECE0>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Coste" ;
+        crm:P190_has_symbolic_content  "Coste" ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300266386> .
+
+<https://resource.swissartresearch.net/person/personen.xml_Sal/appellation/8751B1A0-8492-3832-9BDA-8557BAA93756>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Salomons" ;
+        crm:P190_has_symbolic_content  "Salomons" ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300266386> .
+
+<https://resource.swissartresearch.net/EA0BB100-7905-302F-829B-F32151B5421F/appellation/EA0BB100-7905-302F-829B-F32151B5421F>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Raphael Germann" ;
+        crm:P190_has_symbolic_content  "Raphael Germann" .
+
+<https://resource.swissartresearch.net/person/personen.xml_MVP/appellation/43CD4CA8-9C93-3AEE-91B0-50EC3FB3DBBF>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Vitruv (Marcus Vitruvius Pollio)" ;
+        crm:P190_has_symbolic_content  "Vitruv (Marcus Vitruvius Pollio)" ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/person/personen.xml_Sal>
+        a                        crm:E21_Person ;
+        rdfs:label               "personen.xml_Sal" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/person/personen.xml_Sal/appellation/4021C9C8-028D-33E0-B02D-57BC11AD7BD7> , <https://resource.swissartresearch.net/person/personen.xml_Sal/appellation/09AD25FF-562D-3AFE-B3CD-FAB7D233BB2C> , <https://resource.swissartresearch.net/person/personen.xml_Sal/appellation/8751B1A0-8492-3832-9BDA-8557BAA93756> ;
+        crm:P2_has_type          <https://resource.swissartresearch.net/type/8B0A4404-8F58-388B-886B-DD0D245B22A8> .
+
+<https://resource.swissartresearch.net/person/personen.xml_PAH/appellation/069E9B05-4C14-31F5-A35D-046B676BA254>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "personen.xml_PAH" ;
+        crm:P190_has_symbolic_content  "personen.xml_PAH" ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300404012> .
+
+<https://resource.swissartresearch.net/person/personen.xml_Sal/appellation/4021C9C8-028D-33E0-B02D-57BC11AD7BD7>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "personen.xml_Sal" ;
+        crm:P190_has_symbolic_content  "personen.xml_Sal" ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300404012> .
+
+<https://resource.swissartresearch.net/person/personen.xml_Tr>
+        a                        crm:E21_Person ;
+        rdfs:label               "personen.xml_Tr" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/person/personen.xml_Tr/appellation/F9215BDF-9887-31AC-92A1-B2EF54C024F6> , <https://resource.swissartresearch.net/person/personen.xml_Tr/appellation/ACDFDD6A-1DC0-3BF7-BD55-84C332439DBB> ;
+        crm:P2_has_type          <https://resource.swissartresearch.net/type/8B0A4404-8F58-388B-886B-DD0D245B22A8> .
+
+<https://resource.swissartresearch.net/person/personen.xml_PXC>
+        a                        crm:E21_Person ;
+        rdfs:label               "personen.xml_PXC" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/person/personen.xml_PXC/appellation/4AC53C33-D76C-3383-9E62-DDB1D98112B4> , <https://resource.swissartresearch.net/person/personen.xml_PXC/appellation/54431E4F-7248-34E7-86E2-15D886279179> , <https://resource.swissartresearch.net/person/personen.xml_PXC/appellation/BA3C3536-78DD-3501-8328-365E3860ECE0> ;
+        crm:P2_has_type          <https://resource.swissartresearch.net/type/8B0A4404-8F58-388B-886B-DD0D245B22A8> .
+
+<https://resource.swissartresearch.net/person/personen.xml_MVP/appellation/662BCCFE-8281-3DCF-9649-0D3AB106D5E7>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "personen.xml_MVP" ;
+        crm:P190_has_symbolic_content  "personen.xml_MVP" ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300404012> .
+
+<https://resource.swissartresearch.net/person/F657EA66-4542-3ADF-80A8-89DD8025017A>
+        a                        crm:E21_Person ;
+        rdfs:label               "Raphael Germann" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/EA0BB100-7905-302F-829B-F32151B5421F/appellation/EA0BB100-7905-302F-829B-F32151B5421F> .
+
+<https://resource.swissartresearch.net/type/8B0A4404-8F58-388B-886B-DD0D245B22A8>
+        a           crm:E55_Type ;
+        rdfs:label  "person" .
+
+<https://resource.swissartresearch.net/person/personen.xml_EF/appellation/EC2538D8-3517-3FEC-ACD6-561ADA1AC510>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "personen.xml_EF" ;
+        crm:P190_has_symbolic_content  "personen.xml_EF" ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300404012> .
+
+<http://vocab.getty.edu/aat/300311954>
+        a           crm:E55_Type ;
+        rdfs:label  "reference name"@en .
+
+<https://resource.swissartresearch.net/person/personen.xml_EF/appellation/0B0047B5-E8AE-3DEA-9E84-D94BA579D1D5>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Jean-Baptiste Eugène Napoléon Flandin" ;
+        crm:P190_has_symbolic_content  "Jean-Baptiste Eugène Napoléon Flandin" ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/person/personen.xml_EF/appellation/D3587883-BB9E-3C2F-83D2-43294381670A>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Flandin" ;
+        crm:P190_has_symbolic_content  "Flandin" ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300266386> .
+
+<https://resource.swissartresearch.net/person/personen.xml_PXC/appellation/54431E4F-7248-34E7-86E2-15D886279179>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Pascal Xavier Coste" ;
+        crm:P190_has_symbolic_content  "Pascal Xavier Coste" ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/person/personen.xml_Tr/appellation/F9215BDF-9887-31AC-92A1-B2EF54C024F6>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "personen.xml_Tr" ;
+        crm:P190_has_symbolic_content  "personen.xml_Tr" ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300404012> .
+
+<https://resource.swissartresearch.net/person/personen.xml_PAH/appellation/25C8F8E4-707A-3FC9-9E86-3C6471276119>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Hadrian" ;
+        crm:P190_has_symbolic_content  "Hadrian" ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300266386> .
+
+<https://resource.swissartresearch.net/person/personen.xml_PXC/appellation/4AC53C33-D76C-3383-9E62-DDB1D98112B4>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "personen.xml_PXC" ;
+        crm:P190_has_symbolic_content  "personen.xml_PXC" ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300404012> .
+
+<https://resource.swissartresearch.net/person/personen.xml_PAH/appellation/EAE07E6A-42FB-37BE-8DCF-07C37A97670D>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Hadrian (Publius Aelius Hadrianus)" ;
+        crm:P190_has_symbolic_content  "Hadrian (Publius Aelius Hadrianus)" ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/person/personen.xml_MVP>
+        a                        crm:E21_Person ;
+        rdfs:label               "personen.xml_MVP" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/person/personen.xml_MVP/appellation/662BCCFE-8281-3DCF-9649-0D3AB106D5E7> , <https://resource.swissartresearch.net/person/personen.xml_MVP/appellation/43CD4CA8-9C93-3AEE-91B0-50EC3FB3DBBF> , <https://resource.swissartresearch.net/person/personen.xml_MVP/appellation/F233ED2F-49B9-3989-B77F-FA9461B24184> ;
+        crm:P2_has_type          <https://resource.swissartresearch.net/type/8B0A4404-8F58-388B-886B-DD0D245B22A8> .
+
+<https://resource.swissartresearch.net/person/personen.xml_Sal/appellation/09AD25FF-562D-3AFE-B3CD-FAB7D233BB2C>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Salomon" ;
+        crm:P190_has_symbolic_content  "Salomon" ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300266386> , <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/person/personen.xml_PAH>
+        a                        crm:E21_Person ;
+        rdfs:label               "personen.xml_PAH" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/person/personen.xml_PAH/appellation/069E9B05-4C14-31F5-A35D-046B676BA254> , <https://resource.swissartresearch.net/person/personen.xml_PAH/appellation/EAE07E6A-42FB-37BE-8DCF-07C37A97670D> , <https://resource.swissartresearch.net/person/personen.xml_PAH/appellation/25C8F8E4-707A-3FC9-9E86-3C6471276119> ;
+        crm:P2_has_type          <https://resource.swissartresearch.net/type/8B0A4404-8F58-388B-886B-DD0D245B22A8> .
+
+<https://resource.swissartresearch.net/person/personen.xml_Tr/appellation/ACDFDD6A-1DC0-3BF7-BD55-84C332439DBB>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Trajan" ;
+        crm:P190_has_symbolic_content  "Trajan" ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> , <http://vocab.getty.edu/aat/300266386> .
+
+<https://resource.swissartresearch.net/person/75386AF8-1187-3053-BF89-DB8EBECB5D77>
+        a                        crm:E21_Person ;
+        rdfs:label               "Semper, Gottfried (1803-1879)" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/11F7942D-DB03-32E4-A825-AF34672A7372/appellation/11F7942D-DB03-32E4-A825-AF34672A7372> .
+
+<https://resource.swissartresearch.net/11F7942D-DB03-32E4-A825-AF34672A7372/appellation/11F7942D-DB03-32E4-A825-AF34672A7372>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Semper, Gottfried (1803-1879)" ;
+        crm:P190_has_symbolic_content  "Semper, Gottfried (1803-1879)" .
+
+<http://vocab.getty.edu/aat/300404012>
+        a           crm:E55_Type ;
+        rdfs:label  "unique identifier"@en .
+
+<http://vocab.getty.edu/aat/300266386>
+        a           crm:E55_Type ;
+        rdfs:label  "personal name"@en .

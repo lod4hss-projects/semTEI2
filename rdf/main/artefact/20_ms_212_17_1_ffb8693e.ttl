@@ -1,0 +1,196 @@
+@prefix sari:  <https://resource.swissartresearch.net/> .
+@prefix crmtex: <http://www.cidoc-crm.org/extensions/crmtex/> .
+@prefix lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/> .
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/> .
+@prefix aaao:  <https://ontology.swissartresearch.net/aaao/> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml:   <http://www.w3.org/XML/1998/namespace> .
+@prefix skos:  <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix crmpe: <http://parthenos.d4science.org/CRMext/CRMpe.rdfs/> .
+@prefix crmdig: <http://www.ics.forth.gr/isl/CRMdig/> .
+@prefix crm:   <http://www.cidoc-crm.org/cidoc-crm/> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1871/appellation/82F305E4-3CF3-4BA1-91CE-8DA90BBED9BB>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Prostylos" ;
+        crm:P190_has_symbolic_content  "Prostylos"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0919>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "Plinthus, Plinthe, Plinthenbasis, quadra, Plinthus (die quadra des Vitruv)" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0919/appellation/3467CE11-A462-4327-AEFC-5A027D7B5E29> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0919/appellation/DFE177A6-E41B-40CD-BE7C-0AC19C2E0800> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0919/appellation/C1C0CDFF-CEEE-4BB5-9AB2-FD706B30D884> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1699/appellation/FB645130-38C7-4EED-BF88-72AF826CA4B9>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Säulen" ;
+        crm:P190_has_symbolic_content  "Säulen"@de .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1871/appellation/8EF9C574-FF5B-4FB4-865E-D00533566CB6>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Prostylos" ;
+        crm:P190_has_symbolic_content  "Prostylos"@de .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1699/appellation/CED718BD-3A12-4992-A22D-813000DAAFE7>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Säulen, Stützsäule, Säule, Standsäulen, Zwischensäule, Columnis" ;
+        crm:P190_has_symbolic_content  "Säulen, Stützsäule, Säule, Standsäulen, Zwischensäule, Columnis"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1876/appellation/F327A117-57F6-4998-BC3E-B07497E23C23>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Propylaion des Tempels" ;
+        crm:P190_has_symbolic_content  "Propylaion des Tempels"@de .
+
+<http://vocab.getty.edu/aat/300311954>
+        a           crm:E55_Type ;
+        rdfs:label  "reference name"@en .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0919/appellation/3467CE11-A462-4327-AEFC-5A027D7B5E29>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Plinthus, Plinthe, Plinthenbasis, quadra, Plinthus (die quadra des Vitruv)" ;
+        crm:P190_has_symbolic_content  "Plinthus, Plinthe, Plinthenbasis, quadra, Plinthus (die quadra des Vitruv)"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1876/appellation/3FE8BFAF-2F16-4376-93B4-9472AB8AB17A>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "zu Priene" ;
+        crm:P190_has_symbolic_content  "zu Priene"@de .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1878/appellation/1449EC3C-9DBD-41F2-801E-6812A9902204>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Basis" ;
+        crm:P190_has_symbolic_content  "Basis"@de .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1699/appellation/5F7140E5-73DB-445F-BFEF-F860CFFF0813>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Säule" ;
+        crm:P190_has_symbolic_content  "Säule"@de .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1699>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "Säulen, Stützsäule, Säule, Standsäulen, Zwischensäule, Columnis" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1699/appellation/CED718BD-3A12-4992-A22D-813000DAAFE7> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1699/appellation/5F7140E5-73DB-445F-BFEF-F860CFFF0813> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1699/appellation/3A3E3F03-1AAB-4C0C-8761-3082A608FF77> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1699/appellation/0BB7EA6F-4E1B-4064-B5C5-26E2C069E177> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1699/appellation/FB645130-38C7-4EED-BF88-72AF826CA4B9> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1699/appellation/8BDA6B61-5D1A-413B-9AF3-B7D7A9ADDEED> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1699/appellation/3A3E3F03-1AAB-4C0C-8761-3082A608FF77>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING1699" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING1699" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1876/appellation/F448A323-8A30-4653-8ACE-EAA453213287>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING1876" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING1876" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1878/appellation/37614544-C397-40B5-8F2B-6BC1ABD8AAE0>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Basis, Säulenbasis, Base, Basen" ;
+        crm:P190_has_symbolic_content  "Basis, Säulenbasis, Base, Basen"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1876/appellation/8718992A-19A8-4D4C-BFAE-BAE34EDD928F>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING1876" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING1876" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1878>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "Basis, Säulenbasis, Base, Basen" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1878/appellation/37614544-C397-40B5-8F2B-6BC1ABD8AAE0> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1878/appellation/1449EC3C-9DBD-41F2-801E-6812A9902204> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1878/appellation/E8EFDB4B-288B-4245-B621-70843A1A40CB> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1877/appellation/B30396C5-85CD-49DE-9384-032DB4BB6CCF>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING1877" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING1877" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1877/appellation/E8026186-BA91-48D7-A4CF-63069397DC3E>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Gebälk, Gebälks, Gebälkes, Dachgebälk, Dachgespärre, Dachgespärres, Gespärre des Daches, Holzgebälk, Dachgerüstes" ;
+        crm:P190_has_symbolic_content  "Gebälk, Gebälks, Gebälkes, Dachgebälk, Dachgespärre, Dachgespärres, Gespärre des Daches, Holzgebälk, Dachgerüstes"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0919/appellation/C1C0CDFF-CEEE-4BB5-9AB2-FD706B30D884>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING0919" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING0919" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1878/appellation/E8EFDB4B-288B-4245-B621-70843A1A40CB>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING1878" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING1878" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1877/appellation/CB35F50E-1AA1-495F-ACD9-4BD6EFC88865>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Gebälk" ;
+        crm:P190_has_symbolic_content  "Gebälk"@de .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1699/appellation/8BDA6B61-5D1A-413B-9AF3-B7D7A9ADDEED>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING1699" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING1699" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1871>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "Prostylos" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1871/appellation/82F305E4-3CF3-4BA1-91CE-8DA90BBED9BB> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1871/appellation/8EF9C574-FF5B-4FB4-865E-D00533566CB6> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1871/appellation/5A13930D-A842-458A-918C-8E7CB9F3D26E> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1877>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "Gebälk, Gebälks, Gebälkes, Dachgebälk, Dachgespärre, Dachgespärres, Gespärre des Daches, Holzgebälk, Dachgerüstes" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1877/appellation/E8026186-BA91-48D7-A4CF-63069397DC3E> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1877/appellation/CB35F50E-1AA1-495F-ACD9-4BD6EFC88865> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1877/appellation/B30396C5-85CD-49DE-9384-032DB4BB6CCF> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1876/appellation/EF429332-E312-4F13-8599-BDA7C9E54F78>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Propylaion des Tempels zu Priene" ;
+        crm:P190_has_symbolic_content  "Propylaion des Tempels zu Priene"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1876/appellation/A3EFBAE4-D447-4239-B5DF-0F7B91F6D81B>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Propylaion des Tempels zu Priene" ;
+        crm:P190_has_symbolic_content  "Propylaion des Tempels zu Priene"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1699/appellation/0BB7EA6F-4E1B-4064-B5C5-26E2C069E177>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Säulen, Stützsäule, Säule, Standsäulen, Zwischensäule, Columnis" ;
+        crm:P190_has_symbolic_content  "Säulen, Stützsäule, Säule, Standsäulen, Zwischensäule, Columnis"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<http://vocab.getty.edu/aat/300117127>
+        a           crm:E55_Type ;
+        rdfs:label  "artefact"@en .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1876>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "Propylaion des Tempels zu Priene" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1876/appellation/EF429332-E312-4F13-8599-BDA7C9E54F78> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1876/appellation/3FE8BFAF-2F16-4376-93B4-9472AB8AB17A> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1876/appellation/8718992A-19A8-4D4C-BFAE-BAE34EDD928F> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1876/appellation/A3EFBAE4-D447-4239-B5DF-0F7B91F6D81B> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1876/appellation/F327A117-57F6-4998-BC3E-B07497E23C23> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1876/appellation/F448A323-8A30-4653-8ACE-EAA453213287> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .
+
+<http://vocab.getty.edu/page/aat/300404012>
+        a           crm:E55_Type ;
+        rdfs:label  "unique identifier"@en .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1871/appellation/5A13930D-A842-458A-918C-8E7CB9F3D26E>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING1871" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING1871" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0919/appellation/DFE177A6-E41B-40CD-BE7C-0AC19C2E0800>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Plinthus" ;
+        crm:P190_has_symbolic_content  "Plinthus"@de .

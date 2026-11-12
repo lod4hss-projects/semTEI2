@@ -1,0 +1,156 @@
+@prefix sari:  <https://resource.swissartresearch.net/> .
+@prefix crmtex: <http://www.cidoc-crm.org/extensions/crmtex/> .
+@prefix lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/> .
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/> .
+@prefix aaao:  <https://ontology.swissartresearch.net/aaao/> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml:   <http://www.w3.org/XML/1998/namespace> .
+@prefix skos:  <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix crmpe: <http://parthenos.d4science.org/CRMext/CRMpe.rdfs/> .
+@prefix crmdig: <http://www.ics.forth.gr/isl/CRMdig/> .
+@prefix crm:   <http://www.cidoc-crm.org/cidoc-crm/> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1880/appellation/D1839269-F24B-47C1-B8CB-F21D127D6AB5>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Didymäum bei Milet" ;
+        crm:P190_has_symbolic_content  "Didymäum bei Milet"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1143/appellation/54157BA7-C26D-443D-A136-C305178DA36E>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Säulenkapitäl, korbähnliches Säulenkapitäl, korbähnliches Säulenkapitäl (aus Athribis, Ägypten)" ;
+        crm:P190_has_symbolic_content  "Säulenkapitäl, korbähnliches Säulenkapitäl, korbähnliches Säulenkapitäl (aus Athribis, Ägypten)"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1878/appellation/3CDB6C33-4732-41E0-A347-F2D90C21FFD0>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Basis, Säulenbasis, Base, Basen" ;
+        crm:P190_has_symbolic_content  "Basis, Säulenbasis, Base, Basen"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1143/appellation/79D33476-E784-482A-B9F8-0D5105840ED0>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Kapitäl" ;
+        crm:P190_has_symbolic_content  "Kapitäl"@de .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1874>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "Dipteros" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1874/appellation/392B8012-FF17-48F5-92B7-342179011E2D> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1874/appellation/6ABB31F9-8604-4EAF-96A2-DC779529C9C4> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1874/appellation/31C94A68-5473-420D-9016-CBCBFAFB27F3> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1880/appellation/56BD639D-8294-49EF-B57F-609BAB71D7D1>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Didymäum bei Milet" ;
+        crm:P190_has_symbolic_content  "Didymäum bei Milet"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1880/appellation/F6A2EA5E-A185-4F8C-8716-BA8B452B6E89>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING1880" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING1880" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0306/appellation/63428B38-3F85-443F-934E-D191D45BE7E7>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING0306" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING0306" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<http://vocab.getty.edu/aat/300311954>
+        a           crm:E55_Type ;
+        rdfs:label  "reference name"@en .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1878/appellation/A8BF0BB9-300D-408C-9F43-DD54E7C85976>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING1878" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING1878" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1143/appellation/20D44533-444C-43C7-A248-B41D39F2742A>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING1143" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING1143" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0306/appellation/E182A45D-639A-4A84-AD67-B7B6CB1516CF>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Tempeln" ;
+        crm:P190_has_symbolic_content  "Tempeln"@de .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1878>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "Basis, Säulenbasis, Base, Basen" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1878/appellation/3CDB6C33-4732-41E0-A347-F2D90C21FFD0> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1878/appellation/126B15F2-BDB5-4683-8827-EE757C1E0A74> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1878/appellation/A8BF0BB9-300D-408C-9F43-DD54E7C85976> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1878/appellation/126B15F2-BDB5-4683-8827-EE757C1E0A74>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Basis" ;
+        crm:P190_has_symbolic_content  "Basis"@de .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1880/appellation/B4C2A485-D15F-4E48-BD5A-747100BBEC42>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Didymaeum zu Milete" ;
+        crm:P190_has_symbolic_content  "Didymaeum zu Milete"@de .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0306>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "Tempelbau, Tempel, Heiligtum, Tempels, Tempeln" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0306/appellation/F3A9A1DA-8850-49C1-8442-B3A6459BB217> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0306/appellation/E182A45D-639A-4A84-AD67-B7B6CB1516CF> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0306/appellation/63428B38-3F85-443F-934E-D191D45BE7E7> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1874/appellation/392B8012-FF17-48F5-92B7-342179011E2D>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Dipteros" ;
+        crm:P190_has_symbolic_content  "Dipteros"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1874/appellation/31C94A68-5473-420D-9016-CBCBFAFB27F3>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING1874" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING1874" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1143>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "Säulenkapitäl, korbähnliches Säulenkapitäl, korbähnliches Säulenkapitäl (aus Athribis, Ägypten)" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1143/appellation/54157BA7-C26D-443D-A136-C305178DA36E> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1143/appellation/79D33476-E784-482A-B9F8-0D5105840ED0> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1143/appellation/20D44533-444C-43C7-A248-B41D39F2742A> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0306/appellation/F3A9A1DA-8850-49C1-8442-B3A6459BB217>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Tempelbau, Tempel, Heiligtum, Tempels, Tempeln" ;
+        crm:P190_has_symbolic_content  "Tempelbau, Tempel, Heiligtum, Tempels, Tempeln"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1880>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "Didymäum bei Milet" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1880/appellation/D1839269-F24B-47C1-B8CB-F21D127D6AB5> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1880/appellation/667DAF2A-267A-4785-A6F1-CC26F740793E> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1880/appellation/1BEB7134-082A-408B-A389-B7EB1D79078B> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1880/appellation/56BD639D-8294-49EF-B57F-609BAB71D7D1> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1880/appellation/B4C2A485-D15F-4E48-BD5A-747100BBEC42> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1880/appellation/F6A2EA5E-A185-4F8C-8716-BA8B452B6E89> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1880/appellation/1BEB7134-082A-408B-A389-B7EB1D79078B>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING1880" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING1880" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<http://vocab.getty.edu/aat/300117127>
+        a           crm:E55_Type ;
+        rdfs:label  "artefact"@en .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1880/appellation/667DAF2A-267A-4785-A6F1-CC26F740793E>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Tempel" ;
+        crm:P190_has_symbolic_content  "Tempel"@de .
+
+<http://vocab.getty.edu/page/aat/300404012>
+        a           crm:E55_Type ;
+        rdfs:label  "unique identifier"@en .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1874/appellation/6ABB31F9-8604-4EAF-96A2-DC779529C9C4>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Dipteros" ;
+        crm:P190_has_symbolic_content  "Dipteros"@de .

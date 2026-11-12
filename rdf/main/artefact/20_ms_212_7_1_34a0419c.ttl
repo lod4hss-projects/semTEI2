@@ -1,0 +1,248 @@
+@prefix sari:  <https://resource.swissartresearch.net/> .
+@prefix crmtex: <http://www.cidoc-crm.org/extensions/crmtex/> .
+@prefix lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/> .
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/> .
+@prefix aaao:  <https://ontology.swissartresearch.net/aaao/> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml:   <http://www.w3.org/XML/1998/namespace> .
+@prefix skos:  <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix crmpe: <http://parthenos.d4science.org/CRMext/CRMpe.rdfs/> .
+@prefix crmdig: <http://www.ics.forth.gr/isl/CRMdig/> .
+@prefix crm:   <http://www.cidoc-crm.org/cidoc-crm/> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1840/appellation/085CC2AE-ECEE-45CB-B357-0BD5B801FE9F>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Abakus" ;
+        crm:P190_has_symbolic_content  "Abakus"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1837/appellation/D5315D58-8057-4102-B0E9-B6E69FB34B20>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING1837" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING1837" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0371/appellation/384E431C-7862-4D23-AA5E-90059D50E9AA>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "jonischen Säulenfuss, Ionischen Säulenfuss, Ionische Basis, Ionische Basen" ;
+        crm:P190_has_symbolic_content  "jonischen Säulenfuss, Ionischen Säulenfuss, Ionische Basis, Ionische Basen"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1839/appellation/11FB7047-C235-484C-B3B5-45C64A873B78>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Kapitäl des Heraion" ;
+        crm:P190_has_symbolic_content  "Kapitäl des Heraion"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0371/appellation/D7B8BB22-0508-4107-942D-BC939AC8D748>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING0371" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING0371" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0125/appellation/4591E9CE-272E-4DE1-980E-EDB01A1ACFAD>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Tempel der Hera auf Samos" ;
+        crm:P190_has_symbolic_content  "Tempel der Hera auf Samos"@de .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0371>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "jonischen Säulenfuss, Ionischen Säulenfuss, Ionische Basis, Ionische Basen" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0371/appellation/384E431C-7862-4D23-AA5E-90059D50E9AA> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0371/appellation/3F3B98BC-9813-4C6A-943D-7AEEC161639A> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0371/appellation/D7B8BB22-0508-4107-942D-BC939AC8D748> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0968>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "Dorische Säule, dorische Säulen" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0968/appellation/7A0E64A4-E948-41C6-8F53-62562CECE022> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0968/appellation/53B70240-CF7D-427D-90C7-E88E8DB4C259> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0968/appellation/CEBCF17C-8A44-469E-9519-6185A7F26A43> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1840/appellation/D3A7800C-73B8-4F54-99B0-D9C4E3E5978D>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Abakus" ;
+        crm:P190_has_symbolic_content  "Abakus"@de .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0125/appellation/033421D4-3EB2-4912-AE9E-EE9A8C021D03>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Tempel der Hera von Samos, Tempel der Juno von Samos, Heraion von Samos, Heräum von Samos, samische Tempel der Hera" ;
+        crm:P190_has_symbolic_content  "Tempel der Hera von Samos, Tempel der Juno von Samos, Heraion von Samos, Heräum von Samos, samische Tempel der Hera"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1841/appellation/E6F72B9A-3338-4CDB-BB54-CBC4852B5106>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Tempel auf Cap Sunium" ;
+        crm:P190_has_symbolic_content  "Tempel auf Cap Sunium"@de .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1751/appellation/969CB053-44E9-4374-B87F-A705C1E9A4A2>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "dorisches Echinus" ;
+        crm:P190_has_symbolic_content  "dorisches Echinus"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1841>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "Tempel auf dem Kap Sounion (Sunium), Tempel auf dem Vorgeb. Sunium, Tempel auf Cap Sunium" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1841/appellation/D4F56550-C2F9-4FF0-9C7D-9DC09646BB79> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1841/appellation/E6F72B9A-3338-4CDB-BB54-CBC4852B5106> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1841/appellation/81D7FABC-D022-4DC2-B900-36D12177784C> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1839>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "Kapitäl des Heraion" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1839/appellation/11FB7047-C235-484C-B3B5-45C64A873B78> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1839/appellation/5EA615DA-3D7D-4182-9946-0CD15D44CF2C> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1839/appellation/1C7F0FF6-87F4-4A4E-8B35-7C1EF631DBA8> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1841/appellation/81D7FABC-D022-4DC2-B900-36D12177784C>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING1841" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING1841" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0968/appellation/7A0E64A4-E948-41C6-8F53-62562CECE022>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Dorische Säule, dorische Säulen" ;
+        crm:P190_has_symbolic_content  "Dorische Säule, dorische Säulen"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1840>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "Abakus" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1840/appellation/085CC2AE-ECEE-45CB-B357-0BD5B801FE9F> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1840/appellation/D3A7800C-73B8-4F54-99B0-D9C4E3E5978D> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1840/appellation/3C90EF56-C75E-467A-AE43-397D9D042595> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0371/appellation/3F3B98BC-9813-4C6A-943D-7AEEC161639A>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "ionischer Basis" ;
+        crm:P190_has_symbolic_content  "ionischer Basis"@de .
+
+<http://vocab.getty.edu/aat/300311954>
+        a           crm:E55_Type ;
+        rdfs:label  "reference name"@en .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0968/appellation/53B70240-CF7D-427D-90C7-E88E8DB4C259>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Dorischer Säulen" ;
+        crm:P190_has_symbolic_content  "Dorischer Säulen"@de .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1839/appellation/1C7F0FF6-87F4-4A4E-8B35-7C1EF631DBA8>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING1839" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING1839" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1751/appellation/6FEE024E-3F1E-4AC4-8533-4D67B596C98D>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "dorischen Echinus" ;
+        crm:P190_has_symbolic_content  "dorischen Echinus"@de .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0125/appellation/1806C915-356E-4C00-8342-55FC0E7A68A6>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Tempel" ;
+        crm:P190_has_symbolic_content  "Tempel"@de .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0125/appellation/676DF547-CD75-47A7-AA84-A62696BEB237>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING0125" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING0125" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1751/appellation/4E201CEE-D50C-4865-B3A5-518F1F0A5E3E>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING1751" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING1751" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1841/appellation/D4F56550-C2F9-4FF0-9C7D-9DC09646BB79>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Tempel auf dem Kap Sounion (Sunium), Tempel auf dem Vorgeb. Sunium, Tempel auf Cap Sunium" ;
+        crm:P190_has_symbolic_content  "Tempel auf dem Kap Sounion (Sunium), Tempel auf dem Vorgeb. Sunium, Tempel auf Cap Sunium"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1837>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "Ionische Säule, Ionische Volutensäule" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1837/appellation/CC59427A-C29E-43DE-BB33-4428BDF6E488> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1837/appellation/870B02CA-560A-44CD-A55B-686299A2E80C> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1837/appellation/D5315D58-8057-4102-B0E9-B6E69FB34B20> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1699>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "Säulen, Stützsäule, Säule, Standsäulen, Zwischensäule, Columnis" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1699/appellation/DBFE3ABB-AE35-4906-B636-84BB355276D8> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1699/appellation/C9CFC8D7-E4AC-4F70-8E89-D20B079F460D> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1699/appellation/D2A01EA5-E571-4490-A3A7-C56BE1A01C99> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0968/appellation/CEBCF17C-8A44-469E-9519-6185A7F26A43>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING0968" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING0968" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1837/appellation/870B02CA-560A-44CD-A55B-686299A2E80C>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Voluten- säule" ;
+        crm:P190_has_symbolic_content  "Voluten- säule"@de .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1839/appellation/5EA615DA-3D7D-4182-9946-0CD15D44CF2C>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Kapitäl" ;
+        crm:P190_has_symbolic_content  "Kapitäl"@de .
+
+<http://vocab.getty.edu/aat/300117127>
+        a           crm:E55_Type ;
+        rdfs:label  "artefact"@en .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1837/appellation/CC59427A-C29E-43DE-BB33-4428BDF6E488>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Ionische Säule, Ionische Volutensäule" ;
+        crm:P190_has_symbolic_content  "Ionische Säule, Ionische Volutensäule"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1699/appellation/C9CFC8D7-E4AC-4F70-8E89-D20B079F460D>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Säule" ;
+        crm:P190_has_symbolic_content  "Säule"@de .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0125/appellation/1442F1B3-A67E-4C6D-80C7-9158BE511F08>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Tempel der Hera von Samos, Tempel der Juno von Samos, Heraion von Samos, Heräum von Samos, samische Tempel der Hera" ;
+        crm:P190_has_symbolic_content  "Tempel der Hera von Samos, Tempel der Juno von Samos, Heraion von Samos, Heräum von Samos, samische Tempel der Hera"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1840/appellation/3C90EF56-C75E-467A-AE43-397D9D042595>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING1840" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING1840" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0125>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "Tempel der Hera von Samos, Tempel der Juno von Samos, Heraion von Samos, Heräum von Samos, samische Tempel der Hera" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0125/appellation/033421D4-3EB2-4912-AE9E-EE9A8C021D03> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0125/appellation/1806C915-356E-4C00-8342-55FC0E7A68A6> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0125/appellation/1DB72724-844A-4231-9121-26E1E80E0FB6> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0125/appellation/1442F1B3-A67E-4C6D-80C7-9158BE511F08> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0125/appellation/4591E9CE-272E-4DE1-980E-EDB01A1ACFAD> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0125/appellation/676DF547-CD75-47A7-AA84-A62696BEB237> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1699/appellation/D2A01EA5-E571-4490-A3A7-C56BE1A01C99>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING1699" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING1699" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1751>
+        a                        crm:E18_Physical_Thing ;
+        rdfs:label               "dorisches Echinus" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1751/appellation/969CB053-44E9-4374-B87F-A705C1E9A4A2> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1751/appellation/6FEE024E-3F1E-4AC4-8533-4D67B596C98D> , <https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1751/appellation/4E201CEE-D50C-4865-B3A5-518F1F0A5E3E> ;
+        crm:P2_has_type          <http://vocab.getty.edu/aat/300117127> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING0125/appellation/1DB72724-844A-4231-9121-26E1E80E0FB6>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "artefaktenregister.xml_THING0125" ;
+        crm:P190_has_symbolic_content  "artefaktenregister.xml_THING0125" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/artefact/artefaktenregister.xml_THING1699/appellation/DBFE3ABB-AE35-4906-B636-84BB355276D8>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Säulen, Stützsäule, Säule, Standsäulen, Zwischensäule, Columnis" ;
+        crm:P190_has_symbolic_content  "Säulen, Stützsäule, Säule, Standsäulen, Zwischensäule, Columnis"@de ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<http://vocab.getty.edu/page/aat/300404012>
+        a           crm:E55_Type ;
+        rdfs:label  "unique identifier"@en .

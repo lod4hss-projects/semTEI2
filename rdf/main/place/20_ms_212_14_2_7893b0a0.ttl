@@ -1,0 +1,57 @@
+@prefix sari:  <https://resource.swissartresearch.net/> .
+@prefix crmtex: <http://www.cidoc-crm.org/extensions/crmtex/> .
+@prefix lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/> .
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/> .
+@prefix aaao:  <https://ontology.swissartresearch.net/aaao/> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml:   <http://www.w3.org/XML/1998/namespace> .
+@prefix skos:  <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix crmpe: <http://parthenos.d4science.org/CRMext/CRMpe.rdfs/> .
+@prefix crmdig: <http://www.ics.forth.gr/isl/CRMdig/> .
+@prefix crm:   <http://www.cidoc-crm.org/cidoc-crm/> .
+
+<https://resource.swissartresearch.net/place/ortsregister.xml_LYKIEN1/appellation/046E6B05-263C-34CB-B8F1-82EB7F2237F5>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "ortsregister.xml_LYKIEN1" ;
+        crm:P190_has_symbolic_content  "ortsregister.xml_LYKIEN1" ;
+        crm:P2_has_type                <http://vocab.getty.edu/page/aat/300404012> .
+
+<https://resource.swissartresearch.net/place/ortsregister.xml_LYKIEN1/appellation/323190A4-10B5-3810-AC89-376F68790152>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Lykien" ;
+        crm:P190_has_symbolic_content  "Lykien" ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/place/Lykiens/appellation/025F4E9F-D3C9-3352-80A8-782BEF68B11C>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Lykiens" ;
+        crm:P190_has_symbolic_content  "Lykiens" .
+
+<https://resource.swissartresearch.net/place/304CB0C0-12D9-3892-ADD2-D70663156A2B>
+        a                        crm:E53_Place ;
+        rdfs:label               "Zürich" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/103A821A-3A6A-3B92-BC9F-74A39662BB51/appellation/103A821A-3A6A-3B92-BC9F-74A39662BB51> .
+
+<http://vocab.getty.edu/page/aat/300404012>
+        a           crm:E55_Type ;
+        rdfs:label  "unique identifier"@en .
+
+<https://resource.swissartresearch.net/103A821A-3A6A-3B92-BC9F-74A39662BB51/appellation/103A821A-3A6A-3B92-BC9F-74A39662BB51>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Zürich" ;
+        crm:P190_has_symbolic_content  "Zürich" .
+
+<https://resource.swissartresearch.net/place/ortsregister.xml_LYKIEN1>
+        a                        crm:E53_Place ;
+        rdfs:label               "ortsregister.xml_LYKIEN1" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/place/ortsregister.xml_LYKIEN1/appellation/323190A4-10B5-3810-AC89-376F68790152> , <https://resource.swissartresearch.net/place/Lykiens/appellation/025F4E9F-D3C9-3352-80A8-782BEF68B11C> , <https://resource.swissartresearch.net/place/ortsregister.xml_LYKIEN1/appellation/046E6B05-263C-34CB-B8F1-82EB7F2237F5> ;
+        crm:P2_has_type          <https://resource.swissartresearch.net/place/EBED715E-82A0-30F3-A950-EF6565CDC4A8> .
+
+<https://resource.swissartresearch.net/place/EBED715E-82A0-30F3-A950-EF6565CDC4A8>
+        a           crm:E55_Type ;
+        rdfs:label  "place"@en .
+
+<http://vocab.getty.edu/aat/300311954>
+        a           crm:E55_Type ;
+        rdfs:label  "reference name"@en .

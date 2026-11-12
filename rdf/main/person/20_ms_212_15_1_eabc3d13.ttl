@@ -1,0 +1,96 @@
+@prefix sari:  <https://resource.swissartresearch.net/> .
+@prefix crmtex: <http://www.cidoc-crm.org/extensions/crmtex/> .
+@prefix lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/> .
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/> .
+@prefix aaao:  <https://ontology.swissartresearch.net/aaao/> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml:   <http://www.w3.org/XML/1998/namespace> .
+@prefix skos:  <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix crmpe: <http://parthenos.d4science.org/CRMext/CRMpe.rdfs/> .
+@prefix crmdig: <http://www.ics.forth.gr/isl/CRMdig/> .
+@prefix crm:   <http://www.cidoc-crm.org/cidoc-crm/> .
+
+<http://vocab.getty.edu/aat/300311954>
+        a           crm:E55_Type ;
+        rdfs:label  "reference name"@en .
+
+<https://resource.swissartresearch.net/EA0BB100-7905-302F-829B-F32151B5421F/appellation/EA0BB100-7905-302F-829B-F32151B5421F>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Raphael Germann" ;
+        crm:P190_has_symbolic_content  "Raphael Germann" .
+
+<https://resource.swissartresearch.net/person/personen.xml_DLFP/appellation/226B9A8A-0D1A-37E8-AE9B-5807BA58A5D9>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Domenico Lo Faso Pietrasanta (Herzog von Serradifalco auf Sizilien)" ;
+        crm:P190_has_symbolic_content  "Domenico Lo Faso Pietrasanta (Herzog von Serradifalco auf Sizilien)" ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/person/personen.xml_JIH>
+        a                        crm:E21_Person ;
+        rdfs:label               "personen.xml_JIH" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/person/personen.xml_JIH/appellation/EDBB4E69-D9B9-3A6D-A581-A3A477165F78> , <https://resource.swissartresearch.net/person/personen.xml_JIH/appellation/9576726A-7B58-3E0B-A27B-8CA40EC07291> , <https://resource.swissartresearch.net/person/personen.xml_JIH/appellation/9E8A61FA-B2AA-3645-9252-272003C1A74A> ;
+        crm:P2_has_type          <https://resource.swissartresearch.net/type/8B0A4404-8F58-388B-886B-DD0D245B22A8> .
+
+<https://resource.swissartresearch.net/person/personen.xml_DLFP/appellation/E19EFC62-86F6-31DD-B02D-6A9DA489ED5D>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "personen.xml_DLFP" ;
+        crm:P190_has_symbolic_content  "personen.xml_DLFP" ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300404012> .
+
+<https://resource.swissartresearch.net/person/personen.xml_JIH/appellation/9576726A-7B58-3E0B-A27B-8CA40EC07291>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Jakob Ignaz Hittorff" ;
+        crm:P190_has_symbolic_content  "Jakob Ignaz Hittorff" ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300311954> .
+
+<https://resource.swissartresearch.net/person/personen.xml_DLFP>
+        a                        crm:E21_Person ;
+        rdfs:label               "personen.xml_DLFP" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/person/personen.xml_DLFP/appellation/E19EFC62-86F6-31DD-B02D-6A9DA489ED5D> , <https://resource.swissartresearch.net/person/personen.xml_DLFP/appellation/226B9A8A-0D1A-37E8-AE9B-5807BA58A5D9> , <https://resource.swissartresearch.net/person/personen.xml_DLFP/appellation/E247487F-9575-39B1-90C2-C3172A981FF7> ;
+        crm:P2_has_type          <https://resource.swissartresearch.net/type/8B0A4404-8F58-388B-886B-DD0D245B22A8> .
+
+<https://resource.swissartresearch.net/person/personen.xml_DLFP/appellation/E247487F-9575-39B1-90C2-C3172A981FF7>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Serra di Falco's" ;
+        crm:P190_has_symbolic_content  "Serra di Falco's" ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300266386> .
+
+<https://resource.swissartresearch.net/type/8B0A4404-8F58-388B-886B-DD0D245B22A8>
+        a           crm:E55_Type ;
+        rdfs:label  "person" .
+
+<https://resource.swissartresearch.net/person/personen.xml_JIH/appellation/EDBB4E69-D9B9-3A6D-A581-A3A477165F78>
+        a                              crm:E42_Identifier ;
+        rdfs:label                     "personen.xml_JIH" ;
+        crm:P190_has_symbolic_content  "personen.xml_JIH" ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300404012> .
+
+<https://resource.swissartresearch.net/person/personen.xml_JIH/appellation/9E8A61FA-B2AA-3645-9252-272003C1A74A>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Hittorff" ;
+        crm:P190_has_symbolic_content  "Hittorff" ;
+        crm:P2_has_type                <http://vocab.getty.edu/aat/300266386> .
+
+<http://vocab.getty.edu/aat/300404012>
+        a           crm:E55_Type ;
+        rdfs:label  "unique identifier"@en .
+
+<http://vocab.getty.edu/aat/300266386>
+        a           crm:E55_Type ;
+        rdfs:label  "personal name"@en .
+
+<https://resource.swissartresearch.net/person/75386AF8-1187-3053-BF89-DB8EBECB5D77>
+        a                        crm:E21_Person ;
+        rdfs:label               "Semper, Gottfried (1803-1879)" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/11F7942D-DB03-32E4-A825-AF34672A7372/appellation/11F7942D-DB03-32E4-A825-AF34672A7372> .
+
+<https://resource.swissartresearch.net/person/F657EA66-4542-3ADF-80A8-89DD8025017A>
+        a                        crm:E21_Person ;
+        rdfs:label               "Raphael Germann" ;
+        crm:P1_is_identified_by  <https://resource.swissartresearch.net/EA0BB100-7905-302F-829B-F32151B5421F/appellation/EA0BB100-7905-302F-829B-F32151B5421F> .
+
+<https://resource.swissartresearch.net/11F7942D-DB03-32E4-A825-AF34672A7372/appellation/11F7942D-DB03-32E4-A825-AF34672A7372>
+        a                              crm:E33_E41_Linguistic_Appellation ;
+        rdfs:label                     "Semper, Gottfried (1803-1879)" ;
+        crm:P190_has_symbolic_content  "Semper, Gottfried (1803-1879)" .
