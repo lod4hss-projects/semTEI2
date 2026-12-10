@@ -1,0 +1,61 @@
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX sh: <http://www.w3.org/ns/shacl#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+INSERT { 
+    graph <https://sem-tei.lod4hss.org/graph/shacl> {
+   # Create a NodeShape for every class found
+  ?shapeUri a sh:NodeShape ;
+            sh:targetClass ?class ;
+            sh:name ?classLabel ;
+  
+    # Create PropertyShapes for properties used by instances of that class
+            sh:property [
+                    # rdf:type sh:PropertyShape ;
+                    sh:path ?prop ;
+                    sh:name ?propLabel;
+                    #sh:minCount 1 ; # Assumes if it exists in data, it might be required (adjust logic as needed)
+                    ?predicate ?predicateObject;
+            ].
+    }
+}
+where {
+            {SELECT distinct ?class ?classLabel ?prop ?propLabel ?predicate ?predicateObject ?shapeUri
+            WHERE {
+                graph <https://sem-tei.lod4hss.org/graph/data>
+            
+                    {
+                        # Find instances and their classes
+                    ?instance a ?class .
+                   BIND(IRI(CONCAT(STR(?class),"-shape")) AS ?shapeUri)
+                    
+                    # FILTER (?class != owl:Class) # Exclude meta-classes
+                    
+                    # Find properties used by these instances
+                    ?instance ?prop ?value .
+                    FILTER (?prop != rdf:type) # Exclude rdf:type from property shapes
+                    
+                    OPTIONAL{?value a ?valueClass.}
+                    
+
+                    
+                    # Generate labels
+                    BIND(COALESCE(REPLACE(STR(?class), "^.*/", ""), 'no label') AS ?classLabel)
+                    BIND(COALESCE(REPLACE(STR(?prop), "^.*/", ""), 'no label')  AS ?propLabel)
+
+                    # Determine node kind based on value type
+                    BIND(
+                        IF(isIRI(?value), sh:class, sh:datatype) AS ?predicate
+                    )
+                    BIND(
+                        IF(isIRI(?value), ?valueClass, 'xsd:string') AS ?predicateObject
+                            )
+                    }
+            }
+            #group by ?class ?classLabel ?prop ?propLabel ?predicate 
+            order by ?class
+            }
+    
+}
